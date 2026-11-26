@@ -503,7 +503,7 @@ HTML_TIENDA = r"""<!DOCTYPE html>
                 <p>Cortes vacunos seleccionados, carbón vegetal de espino, alternativas veganas y nuestra integración aditiva con IA en Python (Imperativo, POO y Funcional) para armar tu evento en segundos.</p>
                 <div class="hero-btns">
                     <button class="btn-hero-primary" onclick="abrirModalIA()">⚡ Armar Asado Automático con IA</button>
-                    <a href="#catalogoSeccion" class="btn-hero-secondary">Explorar 24 Productos</a>
+                    <a href="#catalogoSeccion" class="btn-hero-secondary">Explorar 40 Productos</a>
                 </div>
             </div>
         </div>
@@ -513,7 +513,7 @@ HTML_TIENDA = r"""<!DOCTYPE html>
     <main class="main-container" id="catalogoSeccion">
         <div class="controls-bar">
             <div class="category-pills">
-                <button class="cat-pill active" onclick="filtrarCategoria('todos', this)">Todos (24)</button>
+                <button class="cat-pill active" onclick="filtrarCategoria('todos', this)">Todos (40)</button>
                 <button class="cat-pill" onclick="filtrarCategoria('carnico', this)">Carnes & Embutidos</button>
                 <button class="cat-pill" onclick="filtrarCategoria('vegetariano', this)">Vegetariano</button>
                 <button class="cat-pill" onclick="filtrarCategoria('carbon', this)">Carbón & Fuego</button>

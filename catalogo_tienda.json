@@ -11,8 +11,8 @@
       "unidad": "kg",
       "stock": 3.0,
       "sustituto_id": "prod_02",
-      "descripcion": "Corte parrillero premium por excelencia con veteado de grasa infiltrada que garantiza terneza y máxima jugosidad a las brasas.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%237f1d1d%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23b91c1c%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpath%20d%3D%22M18%2032c10-16%2036-22%2054-12%2016%209%2018%2028%208%2042-10%2014-34%2020-52%2012-16-8-20-26-10-42z%22%20fill%3D%22%23b91c1c%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M28%2042c12-6%2026-4%2038%204M32%2056c10-4%2020-2%2028%204%22%20stroke%3D%22%23fca5a5%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%2236%22%20r%3D%227%22%20fill%3D%22%23fef2f2%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ELomo%20Vetado%20Vacuno%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3ECorte%20Premium%20%C2%B7%20Stock%20Cr%C3%ADtico%203.0%20kg%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Corte parrillero premium con infiltración de grasa que garantiza terneza y máxima jugosidad.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rib-steak-raw-MCB.jpg?width=600"
     },
     {
       "id": "prod_02",
@@ -23,8 +23,8 @@
       "unidad": "kg",
       "stock": 15.0,
       "sustituto_id": null,
-      "descripcion": "Corte vacuno versátil de gran sabor parrillero. Sustituto oficial de alto rendimiento ante quiebre de stock de cortes premium.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23991b1b%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23dc2626%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpath%20d%3D%22M18%2032c10-16%2036-22%2054-12%2016%209%2018%2028%208%2042-10%2014-34%2020-52%2012-16-8-20-26-10-42z%22%20fill%3D%22%23b91c1c%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M28%2042c12-6%2026-4%2038%204M32%2056c10-4%2020-2%2028%204%22%20stroke%3D%22%23fca5a5%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%2236%22%20r%3D%227%22%20fill%3D%22%23fef2f2%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ESobrecostilla%20Vacuno%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3ETradici%C3%B3n%20Ganadera%20%C2%B7%20Sustituto%20Oficial%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Corte vacuno sabroso y versátil. Sustituto oficial ante quiebre de stock.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steak_auf_Grill.jpg?width=600"
     },
     {
       "id": "prod_03",
@@ -35,8 +35,8 @@
       "unidad": "pack",
       "stock": 20.0,
       "sustituto_id": null,
-      "descripcion": "Pack de 5 chorizos artesanales aliñados al estilo campestre chileno. Indispensable para los clásicos choripanes con pebre.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%239a3412%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23ea580c%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpath%20d%3D%22M16%2056c8%2014%2028%2018%2046%208%2016-9%2022-26%2016-40-2-4-8-4-10%200-4%2010-12%2020-24%2026-10%205-20%204-26-2-3-3-6%202-2%208z%22%20fill%3D%22%23c2410c%22%20stroke%3D%22%23fed7aa%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M30%2046l6%208M48%2038l5%208M62%2028l6%206%22%20stroke%3D%22%23ffedd5%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EChorizo%20Parrillero%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EPack%205%20Unidades%20%C2%B7%20Don%20Juan%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Pack de 5 chorizos artesanales aliñados al estilo campestre chileno.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chorizos_a_la_parrilla.jpg?width=600"
     },
     {
       "id": "prod_04",
@@ -47,8 +47,8 @@
       "unidad": "pack",
       "stock": 10.0,
       "sustituto_id": null,
-      "descripcion": "Pack de 4 hamburguesas 100% vegetales ricas en proteína. Textura firme y especiado suave ideal para cocinar a la plancha o rejilla.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2314532d%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2315803d%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%2315803d%22%20stroke%3D%22%23bbf7d0%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M30%2050c8-14%2028-14%2036%200-8%2014-28%2014-36%200z%22%20fill%3D%22%234ade80%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2248%22%20r%3D%226%22%20fill%3D%22%2314532d%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EHamburguesa%20Legumbres%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3E100%25%20Veggie%20%C2%B7%20Pack%20Familiar%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Pack de 4 hamburguesas 100% vegetales ricas en proteína, ideales para parrilla.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Veggie-Burger.JPG?width=600"
     },
     {
       "id": "prod_05",
@@ -59,8 +59,8 @@
       "unidad": "unidad",
       "stock": 30.0,
       "sustituto_id": null,
-      "descripcion": "Pimiento fresco de pulpa gruesa y dulce. Perfecto para asar al rescoldo relleno con huevo o queso provolone.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23166534%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2316a34a%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpath%20d%3D%22M48%2022c-16%200-26%2012-26%2028%200%2018%2010%2030%2026%2030s26-12%2026-30c0-16-10-28-26-28z%22%20fill%3D%22%23dc2626%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M48%2022c0-8%204-12%2010-14%22%20stroke%3D%22%2316a34a%22%20stroke-width%3D%225%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EPimiento%20Morr%C3%B3n%20Rojo%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EFresco%20Huerto%20del%20Maipo%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Pimiento fresco de pulpa gruesa y dulce, perfecto para asar relleno.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_bell_pepper.jpg?width=600"
     },
     {
       "id": "prod_06",
@@ -71,8 +71,8 @@
       "unidad": "bolsa",
       "stock": 12.0,
       "sustituto_id": null,
-      "descripcion": "Bolsa de 2.5 kg de carbón vegetal seleccionado. Brasa constante, encendido parejo y duración prolongada para asados familiares.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231f2937%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23374151%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpolygon%20points%3D%2224%2C68%2038%2C32%2058%2C36%2074%2C66%2048%2C78%22%20fill%3D%22%231f2937%22%20stroke%3D%22%239ca3af%22%20stroke-width%3D%223%22/%3E%3Cpolygon%20points%3D%2234%2C58%2048%2C40%2062%2C60%22%20fill%3D%22%23ea580c%22%20opacity%3D%220.85%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2224%22%20r%3D%224%22%20fill%3D%22%23fb923c%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2228%22%20r%3D%223%22%20fill%3D%22%23fdba74%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ECarb%C3%B3n%20Espino%202.5kg%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EBrasa%20Constante%20%C2%B7%20Fuego%20Noble%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Bolsa de 2.5 kg de carbón vegetal de espino. Brasa parejo y duradera.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charcoal_grill.jpg?width=600"
     },
     {
       "id": "prod_07",
@@ -83,8 +83,8 @@
       "unidad": "bolsa",
       "stock": 25.0,
       "sustituto_id": null,
-      "descripcion": "Sal marina gruesa de grano uniforme extraída artesanalmente. Realza los jugos naturales de la carne sin sobre-salar.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23334155%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23475569%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Crect%20x%3D%2226%22%20y%3D%2224%22%20width%3D%2244%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23f8fafc%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2210%22%20rx%3D%223%22%20fill%3D%22%23475569%22/%3E%3Ccircle%20cx%3D%2240%22%20cy%3D%2248%22%20r%3D%223%22%20fill%3D%22%2394a3b8%22/%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%2244%22%20r%3D%223%22%20fill%3D%22%2394a3b8%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2258%22%20r%3D%223%22%20fill%3D%22%2394a3b8%22/%3E%3Ctext%20x%3D%2248%22%20y%3D%2272%22%20font-family%3D%22Arial%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%20text-anchor%3D%22middle%22%3ESAL%3C/text%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ESal%20Parrillera%201kg%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3ESalinas%20de%20C%C3%A1huil%20%C2%B7%20Grano%20Grueso%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Sal marina gruesa artesanal para realzar los jugos de la carne.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saltmill.jpg?width=600"
     },
     {
       "id": "prod_08",
@@ -95,8 +95,8 @@
       "unidad": "botella",
       "stock": 18.0,
       "sustituto_id": null,
-      "descripcion": "Botella familiar de 2.5 litros retornable de refresco gaseoso. Máximo rendimiento para compartir con todos los comensales.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230c4a6e%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230284c7%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Crect%20x%3D%2234%22%20y%3D%2226%22%20width%3D%2228%22%20height%3D%2254%22%20rx%3D%226%22%20fill%3D%22%230284c7%22%20stroke%3D%22%23bae6fd%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2214%22%20width%3D%2216%22%20height%3D%2212%22%20rx%3D%222%22%20fill%3D%22%23e0f2fe%22/%3E%3Crect%20x%3D%2234%22%20y%3D%2244%22%20width%3D%2228%22%20height%3D%2216%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.9%22/%3E%3Ctext%20x%3D%2248%22%20y%3D%2256%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20fill%3D%22%230369a1%22%20text-anchor%3D%22middle%22%3E2.5L%3C/text%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EBebida%20Gaseosa%202.5L%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EFormato%20Familiar%20Retornable%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Botella familiar de 2.5 litros de refresco gaseoso clásico.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coca_Cola_Flasche_-_Original_Taste.jpg?width=600"
     },
     {
       "id": "prod_09",
@@ -107,8 +107,8 @@
       "unidad": "kg",
       "stock": 8.0,
       "sustituto_id": "prod_02",
-      "descripcion": "Corte de cocción rápida y sabor supremo. Se cocina a fuego vivo con piel crocante o limpia a gusto del parrillero.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23881337%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23be123c%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpath%20d%3D%22M18%2032c10-16%2036-22%2054-12%2016%209%2018%2028%208%2042-10%2014-34%2020-52%2012-16-8-20-26-10-42z%22%20fill%3D%22%23b91c1c%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M28%2042c12-6%2026-4%2038%204M32%2056c10-4%2020-2%2028%204%22%20stroke%3D%22%23fca5a5%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%2236%22%20r%3D%227%22%20fill%3D%22%23fef2f2%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EEntra%C3%B1a%20Vacuno%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3ECarnes%20%C3%91uble%20%C2%B7%20Cocci%C3%B3n%20R%C3%A1pida%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Corte delgado de cocción rápida a fuego vivo y sabor intenso.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Skirt_Steak.jpg?width=600"
     },
     {
       "id": "prod_10",
@@ -119,8 +119,8 @@
       "unidad": "kg",
       "stock": 10.0,
       "sustituto_id": "prod_02",
-      "descripcion": "Corte triangular con capa de grasa exterior que protege la carne y concentra los aromas durante asados prolongados.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%237f1d1d%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23991b1b%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpath%20d%3D%22M18%2032c10-16%2036-22%2054-12%2016%209%2018%2028%208%2042-10%2014-34%2020-52%2012-16-8-20-26-10-42z%22%20fill%3D%22%23b91c1c%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M28%2042c12-6%2026-4%2038%204M32%2056c10-4%2020-2%2028%204%22%20stroke%3D%22%23fca5a5%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%2236%22%20r%3D%227%22%20fill%3D%22%23fef2f2%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EPunta%20Picana%20Vacuno%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EPampa%20M%C3%ADa%20%C2%B7%20Corte%20Magro%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Corte triangular con cobertura de grasa que concentra jugos y sabor.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sirloin_steak.JPG?width=600"
     },
     {
       "id": "prod_11",
@@ -131,32 +131,32 @@
       "unidad": "pack",
       "stock": 15.0,
       "sustituto_id": "prod_03",
-      "descripcion": "Pack de 5 longanizas ahumadas con madera nativa y aliño criollo con orégano y comino característico del Valle de Ñuble.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%237c2d12%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c2410c%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpath%20d%3D%22M16%2056c8%2014%2028%2018%2046%208%2016-9%2022-26%2016-40-2-4-8-4-10%200-4%2010-12%2020-24%2026-10%205-20%204-26-2-3-3-6%202-2%208z%22%20fill%3D%22%23c2410c%22%20stroke%3D%22%23fed7aa%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M30%2046l6%208M48%2038l5%208M62%2028l6%206%22%20stroke%3D%22%23ffedd5%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ELonganiza%20de%20Chill%C3%A1n%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EAhumado%20Nativo%20%C2%B7%20Pack%205%20u.%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Pack de 5 longanizas ahumadas con madera nativa y especias chilenas.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hot_chorizo_links.jpg?width=600"
     },
     {
       "id": "prod_12",
-      "nombre": "Prietas Artesanales con Nuez",
-      "marca": "Tradición Sureña",
+      "nombre": "Filete Vacuno Grillé",
+      "marca": "Carnes Selección UTEM",
       "categoria": "carnico",
-      "precio": 4290,
-      "unidad": "pack",
-      "stock": 12.0,
-      "sustituto_id": null,
-      "descripcion": "Pack de 4 unidades aliñadas al punto con cebolla sofrita y nueces del Valle de Aconcagua. Textura cremosa inigualable.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23451a03%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2378350f%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpath%20d%3D%22M16%2056c8%2014%2028%2018%2046%208%2016-9%2022-26%2016-40-2-4-8-4-10%200-4%2010-12%2020-24%2026-10%205-20%204-26-2-3-3-6%202-2%208z%22%20fill%3D%22%23c2410c%22%20stroke%3D%22%23fed7aa%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M30%2046l6%208M48%2038l5%208M62%2028l6%206%22%20stroke%3D%22%23ffedd5%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EPrietas%20con%20Nuez%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EReceta%20Sure%C3%B1a%20%C2%B7%20Pack%204%20u.%3C/text%3E%0A%3C/svg%3E"
+      "precio": 21990,
+      "unidad": "kg",
+      "stock": 6.0,
+      "sustituto_id": "prod_01",
+      "descripcion": "El corte más blando y magro del vacuno, ideal para medallones a la brasa.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Filet_de_b%C5%93uf_grill%C3%A9.jpg?width=600"
     },
     {
       "id": "prod_13",
-      "nombre": "Queso Provolone Hilado para Parrilla",
+      "nombre": "Queso Provolone para Parrilla",
       "marca": "Santa Rosa",
       "categoria": "vegetariano",
       "precio": 3990,
       "unidad": "unidad",
       "stock": 20.0,
       "sustituto_id": null,
-      "descripcion": "Rodaja de 200g de provolone seleccionado. Se dora directamente sobre la parrilla hasta formar una costra dorada crocante.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23854d0e%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23ca8a04%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpath%20d%3D%22M18%2062L48%2024l32%2038H18z%22%20fill%3D%22%23eab308%22%20stroke%3D%22%23fef08a%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2248%22%20r%3D%224%22%20fill%3D%22%23ca8a04%22/%3E%3Ccircle%20cx%3D%2256%22%20cy%3D%2254%22%20r%3D%223%22%20fill%3D%22%23ca8a04%22/%3E%3Ccircle%20cx%3D%2236%22%20cy%3D%2255%22%20r%3D%223%22%20fill%3D%22%23ca8a04%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EQueso%20Provolone%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EEspecial%20Parrilla%20%C2%B7%20200g%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Rodaja de 200g de queso provolone para dorar directo a la parrilla.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Provolone_layered.jpg?width=600"
     },
     {
       "id": "prod_14",
@@ -167,8 +167,8 @@
       "unidad": "bandeja",
       "stock": 18.0,
       "sustituto_id": "prod_05",
-      "descripcion": "Bandeja de 300g con 4 unidades grandes. Ideales para rellenar con queso azul, espinaca o mantequilla de hierbas.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2314532d%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23166534%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2248%22%20r%3D%2232%22%20fill%3D%22%2315803d%22%20stroke%3D%22%23bbf7d0%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M30%2050c8-14%2028-14%2036%200-8%2014-28%2014-36%200z%22%20fill%3D%22%234ade80%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2248%22%20r%3D%226%22%20fill%3D%22%2314532d%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EChampi%C3%B1ones%20Portobello%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EBandeja%20300g%20%C2%B7%20Para%20Rellenar%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Bandeja de 300g ideales para rellenar con queso y hierbas a la brasa.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portobello_mushrooms.jpg?width=600"
     },
     {
       "id": "prod_15",
@@ -179,8 +179,8 @@
       "unidad": "malla",
       "stock": 25.0,
       "sustituto_id": null,
-      "descripcion": "Malla de 3 unidades tiernas y dulces. Aptos para asar enteros en su chala o pincelados con mantequilla con sal.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23713f12%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23a16207%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpath%20d%3D%22M18%2062L48%2024l32%2038H18z%22%20fill%3D%22%23eab308%22%20stroke%3D%22%23fef08a%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2248%22%20r%3D%224%22%20fill%3D%22%23ca8a04%22/%3E%3Ccircle%20cx%3D%2256%22%20cy%3D%2254%22%20r%3D%223%22%20fill%3D%22%23ca8a04%22/%3E%3Ccircle%20cx%3D%2236%22%20cy%3D%2255%22%20r%3D%223%22%20fill%3D%22%23ca8a04%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EChoclos%20Dulces%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EMalla%203%20Unidades%20%C2%B7%20Frescos%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Malla de 3 choclos tiernos para asar con mantequilla y sal.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sweet_corn.jpg?width=600"
     },
     {
       "id": "prod_16",
@@ -191,20 +191,20 @@
       "unidad": "bolsa",
       "stock": 15.0,
       "sustituto_id": "prod_06",
-      "descripcion": "Carbón denso de quebracho blanco de altísimo poder calórico. Genera brasas incandescentes de más de 3 horas de duración.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23111827%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231f2937%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpolygon%20points%3D%2224%2C68%2038%2C32%2058%2C36%2074%2C66%2048%2C78%22%20fill%3D%22%231f2937%22%20stroke%3D%22%239ca3af%22%20stroke-width%3D%223%22/%3E%3Cpolygon%20points%3D%2234%2C58%2048%2C40%2062%2C60%22%20fill%3D%22%23ea580c%22%20opacity%3D%220.85%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2224%22%20r%3D%224%22%20fill%3D%22%23fb923c%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2228%22%20r%3D%223%22%20fill%3D%22%23fdba74%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ECarb%C3%B3n%20Quebracho%204kg%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EAlta%20Duraci%C3%B3n%20%C2%B7%20Fuego%20Sure%C3%B1o%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Carbón denso de alto poder calórico y más de 3 horas de brasa.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cook_on_bbq_charcoal.jpg?width=600"
     },
     {
       "id": "prod_17",
-      "nombre": "Iniciador de Fuego Ecológico 24u",
+      "nombre": "Briketas y Encendido Rápido 3kg",
       "marca": "PyroEco Chile",
       "categoria": "carbon",
-      "precio": 1990,
+      "precio": 4290,
       "unidad": "caja",
       "stock": 30.0,
-      "sustituto_id": null,
-      "descripcion": "Bloques ecológicos de viruta y cera vegetal prensada. Encienden sin humo negro ni olores que alteren el sabor de los alimentos.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%237c2d12%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%239a3412%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpolygon%20points%3D%2224%2C68%2038%2C32%2058%2C36%2074%2C66%2048%2C78%22%20fill%3D%22%231f2937%22%20stroke%3D%22%239ca3af%22%20stroke-width%3D%223%22/%3E%3Cpolygon%20points%3D%2234%2C58%2048%2C40%2062%2C60%22%20fill%3D%22%23ea580c%22%20opacity%3D%220.85%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2224%22%20r%3D%224%22%20fill%3D%22%23fb923c%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2228%22%20r%3D%223%22%20fill%3D%22%23fdba74%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EIniciador%20Ecol%C3%B3gico%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3E24%20Bloques%20%C2%B7%20Sin%20Humo%3C/text%3E%0A%3C/svg%3E"
+      "sustituto_id": "prod_06",
+      "descripcion": "Briketas compactas para encendido limpio, uniforme y sin chispas.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charcoal_Grill_-_Bottom_Vents_and_Indirect_Cooking.jpg?width=600"
     },
     {
       "id": "prod_18",
@@ -215,44 +215,44 @@
       "unidad": "frasco",
       "stock": 22.0,
       "sustituto_id": null,
-      "descripcion": "Receta clásica macerada en aceite de oliva con ajo chilote, ají cacho de cabra, perejil y vinagre de manzana.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2314532d%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2315803d%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Crect%20x%3D%2230%22%20y%3D%2228%22%20width%3D%2236%22%20height%3D%2250%22%20rx%3D%228%22%20fill%3D%22%2315803d%22%20stroke%3D%22%23bbf7d0%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2236%22%20y%3D%2216%22%20width%3D%2224%22%20height%3D%2212%22%20rx%3D%223%22%20fill%3D%22%23dc2626%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2254%22%20r%3D%2210%22%20fill%3D%22%23dcfce7%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EChimichurri%20Artesanal%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EFrasco%20250ml%20%C2%B7%20El%20Quincho%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Macerado en aceite de oliva con ajo, ají cacho de cabra y perejil.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chimichurri2.jpg?width=600"
     },
     {
       "id": "prod_19",
-      "nombre": "Jugo Natural Naranja Plátano 1.5L",
+      "nombre": "Jugo Natural Naranja 1.5L",
       "marca": "Guallarauco",
       "categoria": "bebida",
       "precio": 2990,
       "unidad": "botella",
       "stock": 20.0,
       "sustituto_id": "prod_08",
-      "descripcion": "Jugo 100% fruta natural prensada en frío sin azúcar añadida ni conservantes artificiales. Envase familiar de 1.5L.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23c2410c%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23ea580c%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Crect%20x%3D%2234%22%20y%3D%2226%22%20width%3D%2228%22%20height%3D%2254%22%20rx%3D%226%22%20fill%3D%22%230284c7%22%20stroke%3D%22%23bae6fd%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2214%22%20width%3D%2216%22%20height%3D%2212%22%20rx%3D%222%22%20fill%3D%22%23e0f2fe%22/%3E%3Crect%20x%3D%2234%22%20y%3D%2244%22%20width%3D%2228%22%20height%3D%2216%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.9%22/%3E%3Ctext%20x%3D%2248%22%20y%3D%2256%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20fill%3D%22%230369a1%22%20text-anchor%3D%22middle%22%3E2.5L%3C/text%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EJugo%20Natural%201.5L%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3E100%25%20Fruta%20%C2%B7%20Sin%20Az%C3%BAcar%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Jugo 100% fruta natural prensada sin azúcar añadida.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orange_juice_1.jpg?width=600"
     },
     {
       "id": "prod_20",
       "nombre": "Agua Mineral con Gas 1.6L",
-      "marca": "Vital Manantial",
+      "marca": "San Pellegrino / Vital",
       "categoria": "bebida",
       "precio": 1490,
       "unidad": "botella",
       "stock": 35.0,
       "sustituto_id": "prod_08",
-      "descripcion": "Agua de vertiente cordillerana con burbuja fina y gasificación refrescante, ideal para acompañar cortes a la parrilla.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231e3a8a%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%232563eb%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Crect%20x%3D%2234%22%20y%3D%2226%22%20width%3D%2228%22%20height%3D%2254%22%20rx%3D%226%22%20fill%3D%22%230284c7%22%20stroke%3D%22%23bae6fd%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2214%22%20width%3D%2216%22%20height%3D%2212%22%20rx%3D%222%22%20fill%3D%22%23e0f2fe%22/%3E%3Crect%20x%3D%2234%22%20y%3D%2244%22%20width%3D%2228%22%20height%3D%2216%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.9%22/%3E%3Ctext%20x%3D%2248%22%20y%3D%2256%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20fill%3D%22%230369a1%22%20text-anchor%3D%22middle%22%3E2.5L%3C/text%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EAgua%20Mineral%201.6L%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3ECon%20Gas%20%C2%B7%20Manantial%20Vital%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Agua mineral natural gasificada de vertiente.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Pellegrino_mineral_water.jpg?width=600"
     },
     {
       "id": "prod_21",
-      "nombre": "Costillar de Cerdo Ahumado",
+      "nombre": "Costillar de Cerdo BBQ",
       "marca": "Agrosuper Selección",
       "categoria": "carnico",
       "precio": 8990,
       "unidad": "kg",
       "stock": 12.0,
       "sustituto_id": "prod_02",
-      "descripcion": "Costillar de cerdo jugoso ideal para cocción lenta con salsa BBQ o limón y orégano.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23991b1b%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23b91c1c%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpath%20d%3D%22M18%2032c10-16%2036-22%2054-12%2016%209%2018%2028%208%2042-10%2014-34%2020-52%2012-16-8-20-26-10-42z%22%20fill%3D%22%23b91c1c%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M28%2042c12-6%2026-4%2038%204M32%2056c10-4%2020-2%2028%204%22%20stroke%3D%22%23fca5a5%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%2236%22%20r%3D%227%22%20fill%3D%22%23fef2f2%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ECostillar%20de%20Cerdo%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EAgrosuper%20%C2%B7%20Jugoso%20a%20la%20Brasa%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Costillar de cerdo jugoso ideal para cocción lenta a la parrilla.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/BBQ_RIBS_pork_side_ribs.jpg?width=600"
     },
     {
       "id": "prod_22",
@@ -263,8 +263,8 @@
       "unidad": "kg",
       "stock": 14.0,
       "sustituto_id": null,
-      "descripcion": "Pechuga fresca sin hueso ideal para brochetas parrilleras y menú liviano.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%239a3412%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c2410c%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Cpath%20d%3D%22M18%2032c10-16%2036-22%2054-12%2016%209%2018%2028%208%2042-10%2014-34%2020-52%2012-16-8-20-26-10-42z%22%20fill%3D%22%23b91c1c%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M28%2042c12-6%2026-4%2038%204M32%2056c10-4%2020-2%2028%204%22%20stroke%3D%22%23fca5a5%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%2236%22%20r%3D%227%22%20fill%3D%22%23fef2f2%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EPechuga%20Deshuesada%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EArizt%C3%ADa%20%C2%B7%20Ideal%20Brochetas%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Pechuga fresca sin hueso ideal para brochetas y menú liviano.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/CHICKEN_BREAST.jpg?width=600"
     },
     {
       "id": "prod_23",
@@ -275,20 +275,212 @@
       "unidad": "frasco",
       "stock": 20.0,
       "sustituto_id": null,
-      "descripcion": "Pebre fresco con tomate, cilantro, cebolla morada, ajo y ají verde picado fino.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23166534%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2315803d%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Crect%20x%3D%2230%22%20y%3D%2228%22%20width%3D%2236%22%20height%3D%2250%22%20rx%3D%228%22%20fill%3D%22%2315803d%22%20stroke%3D%22%23bbf7d0%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2236%22%20y%3D%2216%22%20width%3D%2224%22%20height%3D%2212%22%20rx%3D%223%22%20fill%3D%22%23dc2626%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2254%22%20r%3D%2210%22%20fill%3D%22%23dcfce7%22/%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EPebre%20Artesanal%20300g%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3ECl%C3%A1sico%20Chileno%20%C2%B7%20Listo%20para%20Servir%3C/text%3E%0A%3C/svg%3E"
+      "descripcion": "Pebre fresco tradicional con tomate, cilantro, cebolla y ají verde.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pebre.jpg?width=600"
     },
     {
       "id": "prod_24",
-      "nombre": "Cerveza Sin Alcohol 0.0% Pack 6u",
+      "nombre": "Cerveza Sin Alcohol 0.0% 500ml",
       "marca": "Kunstmann Valdivia",
       "categoria": "bebida",
-      "precio": 5990,
+      "precio": 1990,
+      "unidad": "botella",
+      "stock": 24.0,
+      "sustituto_id": "prod_08",
+      "descripcion": "Botella de cerveza artesanal refrescante 0.0% grados de alcohol.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beer_bottle.JPG?width=600"
+    },
+    {
+      "id": "prod_25",
+      "nombre": "Bife Ancho Ribeye Premium",
+      "marca": "Angus Patagonia",
+      "categoria": "carnico",
+      "precio": 17990,
+      "unidad": "kg",
+      "stock": 9.0,
+      "sustituto_id": "prod_01",
+      "descripcion": "Corte argentino-chileno madurado con marmoleo superior.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Longhorn_Steakhouse_Ribeye_steak.jpg?width=600"
+    },
+    {
+      "id": "prod_26",
+      "nombre": "Chuletas de Cordero Magallánico",
+      "marca": "Estancia Austral",
+      "categoria": "carnico",
+      "precio": 15990,
+      "unidad": "kg",
+      "stock": 7.0,
+      "sustituto_id": "prod_02",
+      "descripcion": "Chuletas tiernas de cordero criadas en praderas patagónicas.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lamb_Chops.JPG?width=600"
+    },
+    {
+      "id": "prod_27",
+      "nombre": "Costillar de Cerdo Crudo Entero",
+      "marca": "PorkChile",
+      "categoria": "carnico",
+      "precio": 7990,
+      "unidad": "kg",
+      "stock": 11.0,
+      "sustituto_id": "prod_21",
+      "descripcion": "Pieza entera fresca lista para marinar con limón, ajo y romero.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pork_spare_ribs.jpg?width=600"
+    },
+    {
+      "id": "prod_28",
+      "nombre": "Tocino Ahumado Laminado 250g",
+      "marca": "Cecinas Llanquihue",
+      "categoria": "carnico",
+      "precio": 3890,
+      "unidad": "pack",
+      "stock": 18.0,
+      "sustituto_id": null,
+      "descripcion": "Tocino ahumado en madera de ulmo para envolver brochetas o quesos.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bacon_%281%29.jpg?width=600"
+    },
+    {
+      "id": "prod_29",
+      "nombre": "Hamburguesa Vacuno Clásica Pack 4u",
+      "marca": "La Crianza",
+      "categoria": "carnico",
+      "precio": 5290,
+      "unidad": "pack",
+      "stock": 20.0,
+      "sustituto_id": "prod_03",
+      "descripcion": "Hamburguesas 100% carne vacuna de 150g cada una.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamburger_sandwich.jpg?width=600"
+    },
+    {
+      "id": "prod_30",
+      "nombre": "Marraqueta Fresca Pack 6 Unidades",
+      "marca": "Panadería UTEM",
+      "categoria": "abarrote",
+      "precio": 1690,
+      "unidad": "bolsa",
+      "stock": 30.0,
+      "sustituto_id": null,
+      "descripcion": "Pan batido crocante recién horneado, indispensable para choripanes.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marraqueta_bread.jpg?width=600"
+    },
+    {
+      "id": "prod_31",
+      "nombre": "Pan de Ajo y Mantequilla 300g",
+      "marca": "Boulangerie Sur",
+      "categoria": "abarrote",
+      "precio": 2690,
       "unidad": "pack",
       "stock": 16.0,
-      "sustituto_id": "prod_08",
-      "descripcion": "Pack de 6 botellas de cerveza artesanal 0.0% alcohol elaborada en Valdivia.",
-      "imagen_url": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22400%22%20height%3D%22280%22%20viewBox%3D%220%200%20400%20280%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230f172a%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231e293b%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22400%22%20height%3D%22280%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%2274%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.16%29%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%28152%2C70%29%22%3E%3Crect%20x%3D%2234%22%20y%3D%2226%22%20width%3D%2228%22%20height%3D%2254%22%20rx%3D%226%22%20fill%3D%22%230284c7%22%20stroke%3D%22%23bae6fd%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2214%22%20width%3D%2216%22%20height%3D%2212%22%20rx%3D%222%22%20fill%3D%22%23e0f2fe%22/%3E%3Crect%20x%3D%2234%22%20y%3D%2244%22%20width%3D%2228%22%20height%3D%2216%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.9%22/%3E%3Ctext%20x%3D%2248%22%20y%3D%2256%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20fill%3D%22%230369a1%22%20text-anchor%3D%22middle%22%3E2.5L%3C/text%3E%3C/g%3E%0A%20%20%3Crect%20x%3D%2224%22%20y%3D%22210%22%20width%3D%22352%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22rgba%2817%2C24%2C39%2C0.72%29%22/%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22233%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ECerveza%200.0%25%20Pack%206u%3C/text%3E%0A%20%20%3Ctext%20x%3D%22200%22%20y%3D%22251%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22600%22%20fill%3D%22%23d1fae5%22%20text-anchor%3D%22middle%22%3EKunstmann%20%C2%B7%20Sin%20Alcohol%3C/text%3E%0A%3C/svg%3E"
+      "sustituto_id": "prod_30",
+      "descripcion": "Pan rústico precortado con mantequilla de ajo y perejil para tostar en parrilla.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Garlicbread.jpg?width=600"
+    },
+    {
+      "id": "prod_32",
+      "nombre": "Baguette Rústica Artesanal",
+      "marca": "Panadería UTEM",
+      "categoria": "abarrote",
+      "precio": 1490,
+      "unidad": "unidad",
+      "stock": 22.0,
+      "sustituto_id": "prod_30",
+      "descripcion": "Barra francesa tradicional de corteza crujiente.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baguette.jpg?width=600"
+    },
+    {
+      "id": "prod_33",
+      "nombre": "Palta Hass Seleccionada 1kg",
+      "marca": "Valle de Quillota",
+      "categoria": "vegetariano",
+      "precio": 4990,
+      "unidad": "malla",
+      "stock": 15.0,
+      "sustituto_id": null,
+      "descripcion": "Paltas Hass cremosas maduradas al punto para guacamole o acompañamiento.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado.jpg?width=600"
+    },
+    {
+      "id": "prod_34",
+      "nombre": "Tomates Limachinos 1kg",
+      "marca": "Huerto del Maipo",
+      "categoria": "vegetariano",
+      "precio": 2190,
+      "unidad": "malla",
+      "stock": 24.0,
+      "sustituto_id": null,
+      "descripcion": "Tomates jugosos de piel fina para ensalada a la chilena.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomato_je.jpg?width=600"
+    },
+    {
+      "id": "prod_35",
+      "nombre": "Cebolla Morada Fresca 1kg",
+      "marca": "AgroFresco Central",
+      "categoria": "vegetariano",
+      "precio": 1590,
+      "unidad": "malla",
+      "stock": 28.0,
+      "sustituto_id": null,
+      "descripcion": "Cebolla morada dulce ideal para ensaladas, pebre o asar en rodajas.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_onion.jpg?width=600"
+    },
+    {
+      "id": "prod_36",
+      "nombre": "Papas Mayo / Parrilleras 2kg",
+      "marca": "Chiloé Nativo",
+      "categoria": "vegetariano",
+      "precio": 2490,
+      "unidad": "malla",
+      "stock": 25.0,
+      "sustituto_id": null,
+      "descripcion": "Papas seleccionadas ideales para asar al rescoldo o hacer papas mayo.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Potatoes.jpg?width=600"
+    },
+    {
+      "id": "prod_37",
+      "nombre": "Zapallo Italiano Fresco",
+      "marca": "Huerto del Maipo",
+      "categoria": "vegetariano",
+      "precio": 990,
+      "unidad": "unidad",
+      "stock": 22.0,
+      "sustituto_id": "prod_05",
+      "descripcion": "Zapallito tierno para cortar en láminas y grillar con aceite de oliva.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zucchini-Whole.jpg?width=600"
+    },
+    {
+      "id": "prod_38",
+      "nombre": "Berenjena Morada Seleccionada",
+      "marca": "Huerto del Maipo",
+      "categoria": "vegetariano",
+      "precio": 1290,
+      "unidad": "unidad",
+      "stock": 18.0,
+      "sustituto_id": "prod_37",
+      "descripcion": "Berenjena carnosa ideal para asar en rodajas con sal de mar y orégano.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aubergine.jpg?width=600"
+    },
+    {
+      "id": "prod_39",
+      "nombre": "Salsa Barbecue Ahumada 350g",
+      "marca": "El Quincho Gourmet",
+      "categoria": "abarrote",
+      "precio": 3290,
+      "unidad": "frasco",
+      "stock": 19.0,
+      "sustituto_id": "prod_18",
+      "descripcion": "Salsa BBQ espesa con notas de humo y miel para glasear costillares.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbecuesauces.jpg?width=600"
+    },
+    {
+      "id": "prod_40",
+      "nombre": "Limonada Casera Menta Jengibre 1.5L",
+      "marca": "Guallarauco",
+      "categoria": "bebida",
+      "precio": 2790,
+      "unidad": "botella",
+      "stock": 20.0,
+      "sustituto_id": "prod_19",
+      "descripcion": "Bebida refrescante de limón natural con toque de menta fresca.",
+      "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homemade_Lemonade.jpg?width=600"
     }
   ]
 }

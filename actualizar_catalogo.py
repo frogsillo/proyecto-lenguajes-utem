@@ -1,335 +1,266 @@
 import json
 import os
-import urllib.parse
 
 REPO_DIR = '/home/frog/.gemini/antigravity/scratch/proyecto_lenguajes'
 
-def make_svg(bg1, bg2, icon_svg, label, sublabel):
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280">
-  <defs>
-    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="{bg1}"/>
-      <stop offset="100%" stop-color="{bg2}"/>
-    </linearGradient>
-  </defs>
-  <rect width="400" height="280" fill="url(#g)"/>
-  <circle cx="200" cy="118" r="74" fill="rgba(255,255,255,0.16)"/>
-  <g transform="translate(152,70)">{icon_svg}</g>
-  <rect x="24" y="210" width="352" height="50" rx="10" fill="rgba(17,24,39,0.72)"/>
-  <text x="200" y="233" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">{label}</text>
-  <text x="200" y="251" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#d1fae5" text-anchor="middle">{sublabel}</text>
-</svg>'''
-    return "data:image/svg+xml;utf8," + urllib.parse.quote(svg)
+def wm(filename):
+    return f"https://commons.wikimedia.org/wiki/Special:FilePath/{filename}?width=600"
 
-# Iconos SVG vectoriales limpios por tipo de producto (96x96)
-ICON_STEAK = '<path d="M18 32c10-16 36-22 54-12 16 9 18 28 8 42-10 14-34 20-52 12-16-8-20-26-10-42z" fill="#b91c1c" stroke="#fecaca" stroke-width="4"/><path d="M28 42c12-6 26-4 38 4M32 56c10-4 20-2 28 4" stroke="#fca5a5" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="62" cy="36" r="7" fill="#fef2f2"/>'
-ICON_SAUSAGE = '<path d="M16 56c8 14 28 18 46 8 16-9 22-26 16-40-2-4-8-4-10 0-4 10-12 20-24 26-10 5-20 4-26-2-3-3-6 2-2 8z" fill="#c2410c" stroke="#fed7aa" stroke-width="3"/><path d="M30 46l6 8M48 38l5 8M62 28l6 6" stroke="#ffedd5" stroke-width="2.5" stroke-linecap="round"/>'
-ICON_VEGGIE = '<circle cx="48" cy="48" r="32" fill="#15803d" stroke="#bbf7d0" stroke-width="4"/><path d="M30 50c8-14 28-14 36 0-8 14-28 14-36 0z" fill="#4ade80"/><circle cx="48" cy="48" r="6" fill="#14532d"/>'
-ICON_PEPPER = '<path d="M48 22c-16 0-26 12-26 28 0 18 10 30 26 30s26-12 26-30c0-16-10-28-26-28z" fill="#dc2626" stroke="#fecaca" stroke-width="3"/><path d="M48 22c0-8 4-12 10-14" stroke="#16a34a" stroke-width="5" fill="none" stroke-linecap="round"/>'
-ICON_CHARCOAL = '<polygon points="24,68 38,32 58,36 74,66 48,78" fill="#1f2937" stroke="#9ca3af" stroke-width="3"/><polygon points="34,58 48,40 62,60" fill="#ea580c" opacity="0.85"/><circle cx="48" cy="24" r="4" fill="#fb923c"/><circle cx="60" cy="28" r="3" fill="#fdba74"/>'
-ICON_SALT = '<rect x="26" y="24" width="44" height="54" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="3"/><rect x="30" y="16" width="36" height="10" rx="3" fill="#475569"/><circle cx="40" cy="48" r="3" fill="#94a3b8"/><circle cx="52" cy="44" r="3" fill="#94a3b8"/><circle cx="48" cy="58" r="3" fill="#94a3b8"/><text x="48" y="72" font-family="Arial" font-size="11" font-weight="bold" fill="#334155" text-anchor="middle">SAL</text>'
-ICON_DRINK = '<rect x="34" y="26" width="28" height="54" rx="6" fill="#0284c7" stroke="#bae6fd" stroke-width="3"/><rect x="40" y="14" width="16" height="12" rx="2" fill="#e0f2fe"/><rect x="34" y="44" width="28" height="16" fill="#ffffff" opacity="0.9"/><text x="48" y="56" font-family="Arial" font-size="9" font-weight="bold" fill="#0369a1" text-anchor="middle">2.5L</text>'
-ICON_CHEESE = '<path d="M18 62L48 24l32 38H18z" fill="#eab308" stroke="#fef08a" stroke-width="3"/><circle cx="44" cy="48" r="4" fill="#ca8a04"/><circle cx="56" cy="54" r="3" fill="#ca8a04"/><circle cx="36" cy="55" r="3" fill="#ca8a04"/>'
-ICON_SAUCE = '<rect x="30" y="28" width="36" height="50" rx="8" fill="#15803d" stroke="#bbf7d0" stroke-width="3"/><rect x="36" y="16" width="24" height="12" rx="3" fill="#dc2626"/><circle cx="48" cy="54" r="10" fill="#dcfce7"/>'
+productos_40 = [
+    # --- 1 al 8: BASE OFICIAL (INTACTOS EN REGLAS, PRECIOS Y STOCK) ---
+    {
+        "id": "prod_01", "nombre": "Lomo Vetado Vacuno", "marca": "Carnes Selección UTEM",
+        "categoria": "carnico", "precio": 14990, "unidad": "kg", "stock": 3.0, "sustituto_id": "prod_02",
+        "descripcion": "Corte parrillero premium con infiltración de grasa que garantiza terneza y máxima jugosidad.",
+        "imagen_url": wm("Rib-steak-raw-MCB.jpg")
+    },
+    {
+        "id": "prod_02", "nombre": "Sobrecostilla Vacuno", "marca": "Tradición Ganadera",
+        "categoria": "carnico", "precio": 9990, "unidad": "kg", "stock": 15.0, "sustituto_id": None,
+        "descripcion": "Corte vacuno sabroso y versátil. Sustituto oficial ante quiebre de stock.",
+        "imagen_url": wm("Steak_auf_Grill.jpg")
+    },
+    {
+        "id": "prod_03", "nombre": "Chorizo Parrillero Artesanal", "marca": "Embutidos Don Juan",
+        "categoria": "carnico", "precio": 4990, "unidad": "pack", "stock": 20.0, "sustituto_id": None,
+        "descripcion": "Pack de 5 chorizos artesanales aliñados al estilo campestre chileno.",
+        "imagen_url": wm("Chorizos_a_la_parrilla.jpg")
+    },
+    {
+        "id": "prod_04", "nombre": "Hamburguesa de Lentejas / Garbanzos", "marca": "GreenParrilla Veggie",
+        "categoria": "vegetariano", "precio": 3990, "unidad": "pack", "stock": 10.0, "sustituto_id": None,
+        "descripcion": "Pack de 4 hamburguesas 100% vegetales ricas en proteína, ideales para parrilla.",
+        "imagen_url": wm("Veggie-Burger.JPG")
+    },
+    {
+        "id": "prod_05", "nombre": "Pimiento Morrón Rojo", "marca": "Huerto del Maipo",
+        "categoria": "vegetariano", "precio": 1200, "unidad": "unidad", "stock": 30.0, "sustituto_id": None,
+        "descripcion": "Pimiento fresco de pulpa gruesa y dulce, perfecto para asar relleno.",
+        "imagen_url": wm("Red_bell_pepper.jpg")
+    },
+    {
+        "id": "prod_06", "nombre": "Carbón Vegetal Espino 2.5kg", "marca": "Fuego Noble",
+        "categoria": "carbon", "precio": 3500, "unidad": "bolsa", "stock": 12.0, "sustituto_id": None,
+        "descripcion": "Bolsa de 2.5 kg de carbón vegetal de espino. Brasa parejo y duradera.",
+        "imagen_url": wm("Charcoal_grill.jpg")
+    },
+    {
+        "id": "prod_07", "nombre": "Sal Parrillera Gruesa 1kg", "marca": "Salinas de Cáhuil",
+        "categoria": "sal", "precio": 1500, "unidad": "bolsa", "stock": 25.0, "sustituto_id": None,
+        "descripcion": "Sal marina gruesa artesanal para realzar los jugos de la carne.",
+        "imagen_url": wm("Saltmill.jpg")
+    },
+    {
+        "id": "prod_08", "nombre": "Bebida Gaseosa 2.5L", "marca": "Embonor Clásica",
+        "categoria": "bebida", "precio": 2500, "unidad": "botella", "stock": 18.0, "sustituto_id": None,
+        "descripcion": "Botella familiar de 2.5 litros de refresco gaseoso clásico.",
+        "imagen_url": wm("Coca_Cola_Flasche_-_Original_Taste.jpg")
+    },
 
-productos_24 = [
+    # --- 9 al 24: EXPANSIÓN PARRILLERA ---
     {
-        "id": "prod_01",
-        "nombre": "Lomo Vetado Vacuno",
-        "marca": "Carnes Selección UTEM",
-        "categoria": "carnico",
-        "precio": 14990,
-        "unidad": "kg",
-        "stock": 3.0,
-        "sustituto_id": "prod_02",
-        "descripcion": "Corte parrillero premium por excelencia con veteado de grasa infiltrada que garantiza terneza y máxima jugosidad a las brasas.",
-        "imagen_url": make_svg("#7f1d1d", "#b91c1c", ICON_STEAK, "Lomo Vetado Vacuno", "Corte Premium · Stock Crítico 3.0 kg")
+        "id": "prod_09", "nombre": "Entraña Vacuno Nacional", "marca": "Carnes Ñuble",
+        "categoria": "carnico", "precio": 18990, "unidad": "kg", "stock": 8.0, "sustituto_id": "prod_02",
+        "descripcion": "Corte delgado de cocción rápida a fuego vivo y sabor intenso.",
+        "imagen_url": wm("Skirt_Steak.jpg")
     },
     {
-        "id": "prod_02",
-        "nombre": "Sobrecostilla Vacuno",
-        "marca": "Tradición Ganadera",
-        "categoria": "carnico",
-        "precio": 9990,
-        "unidad": "kg",
-        "stock": 15.0,
-        "sustituto_id": None,
-        "descripcion": "Corte vacuno versátil de gran sabor parrillero. Sustituto oficial de alto rendimiento ante quiebre de stock de cortes premium.",
-        "imagen_url": make_svg("#991b1b", "#dc2626", ICON_STEAK, "Sobrecostilla Vacuno", "Tradición Ganadera · Sustituto Oficial")
+        "id": "prod_10", "nombre": "Punta Picana Vacuno", "marca": "Pampa Mía",
+        "categoria": "carnico", "precio": 12990, "unidad": "kg", "stock": 10.0, "sustituto_id": "prod_02",
+        "descripcion": "Corte triangular con cobertura de grasa que concentra jugos y sabor.",
+        "imagen_url": wm("Sirloin_steak.JPG")
     },
     {
-        "id": "prod_03",
-        "nombre": "Chorizo Parrillero Artesanal",
-        "marca": "Embutidos Don Juan",
-        "categoria": "carnico",
-        "precio": 4990,
-        "unidad": "pack",
-        "stock": 20.0,
-        "sustituto_id": None,
-        "descripcion": "Pack de 5 chorizos artesanales aliñados al estilo campestre chileno. Indispensable para los clásicos choripanes con pebre.",
-        "imagen_url": make_svg("#9a3412", "#ea580c", ICON_SAUSAGE, "Chorizo Parrillero", "Pack 5 Unidades · Don Juan")
+        "id": "prod_11", "nombre": "Longaniza Tradicional de Chillán", "marca": "Don Teo Artesanal",
+        "categoria": "carnico", "precio": 5490, "unidad": "pack", "stock": 15.0, "sustituto_id": "prod_03",
+        "descripcion": "Pack de 5 longanizas ahumadas con madera nativa y especias chilenas.",
+        "imagen_url": wm("Hot_chorizo_links.jpg")
     },
     {
-        "id": "prod_04",
-        "nombre": "Hamburguesa de Lentejas / Garbanzos",
-        "marca": "GreenParrilla Veggie",
-        "categoria": "vegetariano",
-        "precio": 3990,
-        "unidad": "pack",
-        "stock": 10.0,
-        "sustituto_id": None,
-        "descripcion": "Pack de 4 hamburguesas 100% vegetales ricas en proteína. Textura firme y especiado suave ideal para cocinar a la plancha o rejilla.",
-        "imagen_url": make_svg("#14532d", "#15803d", ICON_VEGGIE, "Hamburguesa Legumbres", "100% Veggie · Pack Familiar")
+        "id": "prod_12", "nombre": "Filete Vacuno Grillé", "marca": "Carnes Selección UTEM",
+        "categoria": "carnico", "precio": 21990, "unidad": "kg", "stock": 6.0, "sustituto_id": "prod_01",
+        "descripcion": "El corte más blando y magro del vacuno, ideal para medallones a la brasa.",
+        "imagen_url": wm("Filet_de_b%C5%93uf_grill%C3%A9.jpg")
     },
     {
-        "id": "prod_05",
-        "nombre": "Pimiento Morrón Rojo",
-        "marca": "Huerto del Maipo",
-        "categoria": "vegetariano",
-        "precio": 1200,
-        "unidad": "unidad",
-        "stock": 30.0,
-        "sustituto_id": None,
-        "descripcion": "Pimiento fresco de pulpa gruesa y dulce. Perfecto para asar al rescoldo relleno con huevo o queso provolone.",
-        "imagen_url": make_svg("#166534", "#16a34a", ICON_PEPPER, "Pimiento Morrón Rojo", "Fresco Huerto del Maipo")
+        "id": "prod_13", "nombre": "Queso Provolone para Parrilla", "marca": "Santa Rosa",
+        "categoria": "vegetariano", "precio": 3990, "unidad": "unidad", "stock": 20.0, "sustituto_id": None,
+        "descripcion": "Rodaja de 200g de queso provolone para dorar directo a la parrilla.",
+        "imagen_url": wm("Provolone_layered.jpg")
     },
     {
-        "id": "prod_06",
-        "nombre": "Carbón Vegetal Espino 2.5kg",
-        "marca": "Fuego Noble",
-        "categoria": "carbon",
-        "precio": 3500,
-        "unidad": "bolsa",
-        "stock": 12.0,
-        "sustituto_id": None,
-        "descripcion": "Bolsa de 2.5 kg de carbón vegetal seleccionado. Brasa constante, encendido parejo y duración prolongada para asados familiares.",
-        "imagen_url": make_svg("#1f2937", "#374151", ICON_CHARCOAL, "Carbón Espino 2.5kg", "Brasa Constante · Fuego Noble")
+        "id": "prod_14", "nombre": "Champiñones Portobello Gigantes", "marca": "Fungi Del Valle",
+        "categoria": "vegetariano", "precio": 2490, "unidad": "bandeja", "stock": 18.0, "sustituto_id": "prod_05",
+        "descripcion": "Bandeja de 300g ideales para rellenar con queso y hierbas a la brasa.",
+        "imagen_url": wm("Portobello_mushrooms.jpg")
     },
     {
-        "id": "prod_07",
-        "nombre": "Sal Parrillera Gruesa 1kg",
-        "marca": "Salinas de Cáhuil",
-        "categoria": "sal",
-        "precio": 1500,
-        "unidad": "bolsa",
-        "stock": 25.0,
-        "sustituto_id": None,
-        "descripcion": "Sal marina gruesa de grano uniforme extraída artesanalmente. Realza los jugos naturales de la carne sin sobre-salar.",
-        "imagen_url": make_svg("#334155", "#475569", ICON_SALT, "Sal Parrillera 1kg", "Salinas de Cáhuil · Grano Grueso")
+        "id": "prod_15", "nombre": "Choclos Dulces Selección", "marca": "AgroFresco Central",
+        "categoria": "vegetariano", "precio": 1990, "unidad": "malla", "stock": 25.0, "sustituto_id": None,
+        "descripcion": "Malla de 3 choclos tiernos para asar con mantequilla y sal.",
+        "imagen_url": wm("Sweet_corn.jpg")
     },
     {
-        "id": "prod_08",
-        "nombre": "Bebida Gaseosa 2.5L",
-        "marca": "Embonor Clásica",
-        "categoria": "bebida",
-        "precio": 2500,
-        "unidad": "botella",
-        "stock": 18.0,
-        "sustituto_id": None,
-        "descripcion": "Botella familiar de 2.5 litros retornable de refresco gaseoso. Máximo rendimiento para compartir con todos los comensales.",
-        "imagen_url": make_svg("#0c4a6e", "#0284c7", ICON_DRINK, "Bebida Gaseosa 2.5L", "Formato Familiar Retornable")
+        "id": "prod_16", "nombre": "Carbón Quebracho Blanco 4kg", "marca": "Fuego Sureño Premium",
+        "categoria": "carbon", "precio": 5990, "unidad": "bolsa", "stock": 15.0, "sustituto_id": "prod_06",
+        "descripcion": "Carbón denso de alto poder calórico y más de 3 horas de brasa.",
+        "imagen_url": wm("Cook_on_bbq_charcoal.jpg")
     },
     {
-        "id": "prod_09",
-        "nombre": "Entraña Vacuno Nacional",
-        "marca": "Carnes Ñuble",
-        "categoria": "carnico",
-        "precio": 18990,
-        "unidad": "kg",
-        "stock": 8.0,
-        "sustituto_id": "prod_02",
-        "descripcion": "Corte de cocción rápida y sabor supremo. Se cocina a fuego vivo con piel crocante o limpia a gusto del parrillero.",
-        "imagen_url": make_svg("#881337", "#be123c", ICON_STEAK, "Entraña Vacuno", "Carnes Ñuble · Cocción Rápida")
+        "id": "prod_17", "nombre": "Briketas y Encendido Rápido 3kg", "marca": "PyroEco Chile",
+        "categoria": "carbon", "precio": 4290, "unidad": "caja", "stock": 30.0, "sustituto_id": "prod_06",
+        "descripcion": "Briketas compactas para encendido limpio, uniforme y sin chispas.",
+        "imagen_url": wm("Charcoal_Grill_-_Bottom_Vents_and_Indirect_Cooking.jpg")
     },
     {
-        "id": "prod_10",
-        "nombre": "Punta Picana Vacuno",
-        "marca": "Pampa Mía",
-        "categoria": "carnico",
-        "precio": 12990,
-        "unidad": "kg",
-        "stock": 10.0,
-        "sustituto_id": "prod_02",
-        "descripcion": "Corte triangular con capa de grasa exterior que protege la carne y concentra los aromas durante asados prolongados.",
-        "imagen_url": make_svg("#7f1d1d", "#991b1b", ICON_STEAK, "Punta Picana Vacuno", "Pampa Mía · Corte Magro")
+        "id": "prod_18", "nombre": "Chimichurri Parrillero Artesanal 250ml", "marca": "El Quincho Gourmet",
+        "categoria": "abarrote", "precio": 2990, "unidad": "frasco", "stock": 22.0, "sustituto_id": None,
+        "descripcion": "Macerado en aceite de oliva con ajo, ají cacho de cabra y perejil.",
+        "imagen_url": wm("Chimichurri2.jpg")
     },
     {
-        "id": "prod_11",
-        "nombre": "Longaniza Tradicional de Chillán",
-        "marca": "Don Teo Artesanal",
-        "categoria": "carnico",
-        "precio": 5490,
-        "unidad": "pack",
-        "stock": 15.0,
-        "sustituto_id": "prod_03",
-        "descripcion": "Pack de 5 longanizas ahumadas con madera nativa y aliño criollo con orégano y comino característico del Valle de Ñuble.",
-        "imagen_url": make_svg("#7c2d12", "#c2410c", ICON_SAUSAGE, "Longaniza de Chillán", "Ahumado Nativo · Pack 5 u.")
+        "id": "prod_19", "nombre": "Jugo Natural Naranja 1.5L", "marca": "Guallarauco",
+        "categoria": "bebida", "precio": 2990, "unidad": "botella", "stock": 20.0, "sustituto_id": "prod_08",
+        "descripcion": "Jugo 100% fruta natural prensada sin azúcar añadida.",
+        "imagen_url": wm("Orange_juice_1.jpg")
     },
     {
-        "id": "prod_12",
-        "nombre": "Prietas Artesanales con Nuez",
-        "marca": "Tradición Sureña",
-        "categoria": "carnico",
-        "precio": 4290,
-        "unidad": "pack",
-        "stock": 12.0,
-        "sustituto_id": None,
-        "descripcion": "Pack de 4 unidades aliñadas al punto con cebolla sofrita y nueces del Valle de Aconcagua. Textura cremosa inigualable.",
-        "imagen_url": make_svg("#451a03", "#78350f", ICON_SAUSAGE, "Prietas con Nuez", "Receta Sureña · Pack 4 u.")
+        "id": "prod_20", "nombre": "Agua Mineral con Gas 1.6L", "marca": "San Pellegrino / Vital",
+        "categoria": "bebida", "precio": 1490, "unidad": "botella", "stock": 35.0, "sustituto_id": "prod_08",
+        "descripcion": "Agua mineral natural gasificada de vertiente.",
+        "imagen_url": wm("San_Pellegrino_mineral_water.jpg")
     },
     {
-        "id": "prod_13",
-        "nombre": "Queso Provolone Hilado para Parrilla",
-        "marca": "Santa Rosa",
-        "categoria": "vegetariano",
-        "precio": 3990,
-        "unidad": "unidad",
-        "stock": 20.0,
-        "sustituto_id": None,
-        "descripcion": "Rodaja de 200g de provolone seleccionado. Se dora directamente sobre la parrilla hasta formar una costra dorada crocante.",
-        "imagen_url": make_svg("#854d0e", "#ca8a04", ICON_CHEESE, "Queso Provolone", "Especial Parrilla · 200g")
+        "id": "prod_21", "nombre": "Costillar de Cerdo BBQ", "marca": "Agrosuper Selección",
+        "categoria": "carnico", "precio": 8990, "unidad": "kg", "stock": 12.0, "sustituto_id": "prod_02",
+        "descripcion": "Costillar de cerdo jugoso ideal para cocción lenta a la parrilla.",
+        "imagen_url": wm("BBQ_RIBS_pork_side_ribs.jpg")
     },
     {
-        "id": "prod_14",
-        "nombre": "Champiñones Portobello Gigantes",
-        "marca": "Fungi Del Valle",
-        "categoria": "vegetariano",
-        "precio": 2490,
-        "unidad": "bandeja",
-        "stock": 18.0,
-        "sustituto_id": "prod_05",
-        "descripcion": "Bandeja de 300g con 4 unidades grandes. Ideales para rellenar con queso azul, espinaca o mantequilla de hierbas.",
-        "imagen_url": make_svg("#14532d", "#166534", ICON_VEGGIE, "Champiñones Portobello", "Bandeja 300g · Para Rellenar")
+        "id": "prod_22", "nombre": "Pechuga de Pollo Deshuesada", "marca": "Ariztía",
+        "categoria": "carnico", "precio": 5490, "unidad": "kg", "stock": 14.0, "sustituto_id": None,
+        "descripcion": "Pechuga fresca sin hueso ideal para brochetas y menú liviano.",
+        "imagen_url": wm("CHICKEN_BREAST.jpg")
     },
     {
-        "id": "prod_15",
-        "nombre": "Choclos Dulces Selección",
-        "marca": "AgroFresco Central",
-        "categoria": "vegetariano",
-        "precio": 1990,
-        "unidad": "malla",
-        "stock": 25.0,
-        "sustituto_id": None,
-        "descripcion": "Malla de 3 unidades tiernas y dulces. Aptos para asar enteros en su chala o pincelados con mantequilla con sal.",
-        "imagen_url": make_svg("#713f12", "#a16207", ICON_CHEESE, "Choclos Dulces", "Malla 3 Unidades · Frescos")
+        "id": "prod_23", "nombre": "Pebre Chileno Artesanal 300g", "marca": "El Quincho Gourmet",
+        "categoria": "abarrote", "precio": 2290, "unidad": "frasco", "stock": 20.0, "sustituto_id": None,
+        "descripcion": "Pebre fresco tradicional con tomate, cilantro, cebolla y ají verde.",
+        "imagen_url": wm("Pebre.jpg")
     },
     {
-        "id": "prod_16",
-        "nombre": "Carbón Quebracho Blanco 4kg",
-        "marca": "Fuego Sureño Premium",
-        "categoria": "carbon",
-        "precio": 5990,
-        "unidad": "bolsa",
-        "stock": 15.0,
-        "sustituto_id": "prod_06",
-        "descripcion": "Carbón denso de quebracho blanco de altísimo poder calórico. Genera brasas incandescentes de más de 3 horas de duración.",
-        "imagen_url": make_svg("#111827", "#1f2937", ICON_CHARCOAL, "Carbón Quebracho 4kg", "Alta Duración · Fuego Sureño")
+        "id": "prod_24", "nombre": "Cerveza Sin Alcohol 0.0% 500ml", "marca": "Kunstmann Valdivia",
+        "categoria": "bebida", "precio": 1990, "unidad": "botella", "stock": 24.0, "sustituto_id": "prod_08",
+        "descripcion": "Botella de cerveza artesanal refrescante 0.0% grados de alcohol.",
+        "imagen_url": wm("Beer_bottle.JPG")
+    },
+
+    # --- 25 al 40: NUEVOS PRODUCTOS REALES PARA COMPLETAR 40 SKUs ---
+    {
+        "id": "prod_25", "nombre": "Bife Ancho Ribeye Premium", "marca": "Angus Patagonia",
+        "categoria": "carnico", "precio": 17990, "unidad": "kg", "stock": 9.0, "sustituto_id": "prod_01",
+        "descripcion": "Corte argentino-chileno madurado con marmoleo superior.",
+        "imagen_url": wm("Longhorn_Steakhouse_Ribeye_steak.jpg")
     },
     {
-        "id": "prod_17",
-        "nombre": "Iniciador de Fuego Ecológico 24u",
-        "marca": "PyroEco Chile",
-        "categoria": "carbon",
-        "precio": 1990,
-        "unidad": "caja",
-        "stock": 30.0,
-        "sustituto_id": None,
-        "descripcion": "Bloques ecológicos de viruta y cera vegetal prensada. Encienden sin humo negro ni olores que alteren el sabor de los alimentos.",
-        "imagen_url": make_svg("#7c2d12", "#9a3412", ICON_CHARCOAL, "Iniciador Ecológico", "24 Bloques · Sin Humo")
+        "id": "prod_26", "nombre": "Chuletas de Cordero Magallánico", "marca": "Estancia Austral",
+        "categoria": "carnico", "precio": 15990, "unidad": "kg", "stock": 7.0, "sustituto_id": "prod_02",
+        "descripcion": "Chuletas tiernas de cordero criadas en praderas patagónicas.",
+        "imagen_url": wm("Lamb_Chops.JPG")
     },
     {
-        "id": "prod_18",
-        "nombre": "Chimichurri Parrillero Artesanal 250ml",
-        "marca": "El Quincho Gourmet",
-        "categoria": "abarrote",
-        "precio": 2990,
-        "unidad": "frasco",
-        "stock": 22.0,
-        "sustituto_id": None,
-        "descripcion": "Receta clásica macerada en aceite de oliva con ajo chilote, ají cacho de cabra, perejil y vinagre de manzana.",
-        "imagen_url": make_svg("#14532d", "#15803d", ICON_SAUCE, "Chimichurri Artesanal", "Frasco 250ml · El Quincho")
+        "id": "prod_27", "nombre": "Costillar de Cerdo Crudo Entero", "marca": "PorkChile",
+        "categoria": "carnico", "precio": 7990, "unidad": "kg", "stock": 11.0, "sustituto_id": "prod_21",
+        "descripcion": "Pieza entera fresca lista para marinar con limón, ajo y romero.",
+        "imagen_url": wm("Pork_spare_ribs.jpg")
     },
     {
-        "id": "prod_19",
-        "nombre": "Jugo Natural Naranja Plátano 1.5L",
-        "marca": "Guallarauco",
-        "categoria": "bebida",
-        "precio": 2990,
-        "unidad": "botella",
-        "stock": 20.0,
-        "sustituto_id": "prod_08",
-        "descripcion": "Jugo 100% fruta natural prensada en frío sin azúcar añadida ni conservantes artificiales. Envase familiar de 1.5L.",
-        "imagen_url": make_svg("#c2410c", "#ea580c", ICON_DRINK, "Jugo Natural 1.5L", "100% Fruta · Sin Azúcar")
+        "id": "prod_28", "nombre": "Tocino Ahumado Laminado 250g", "marca": "Cecinas Llanquihue",
+        "categoria": "carnico", "precio": 3890, "unidad": "pack", "stock": 18.0, "sustituto_id": None,
+        "descripcion": "Tocino ahumado en madera de ulmo para envolver brochetas o quesos.",
+        "imagen_url": wm("Bacon_%281%29.jpg")
     },
     {
-        "id": "prod_20",
-        "nombre": "Agua Mineral con Gas 1.6L",
-        "marca": "Vital Manantial",
-        "categoria": "bebida",
-        "precio": 1490,
-        "unidad": "botella",
-        "stock": 35.0,
-        "sustituto_id": "prod_08",
-        "descripcion": "Agua de vertiente cordillerana con burbuja fina y gasificación refrescante, ideal para acompañar cortes a la parrilla.",
-        "imagen_url": make_svg("#1e3a8a", "#2563eb", ICON_DRINK, "Agua Mineral 1.6L", "Con Gas · Manantial Vital")
+        "id": "prod_29", "nombre": "Hamburguesa Vacuno Clásica Pack 4u", "marca": "La Crianza",
+        "categoria": "carnico", "precio": 5290, "unidad": "pack", "stock": 20.0, "sustituto_id": "prod_03",
+        "descripcion": "Hamburguesas 100% carne vacuna de 150g cada una.",
+        "imagen_url": wm("Hamburger_sandwich.jpg")
     },
     {
-        "id": "prod_21",
-        "nombre": "Costillar de Cerdo Ahumado",
-        "marca": "Agrosuper Selección",
-        "categoria": "carnico",
-        "precio": 8990,
-        "unidad": "kg",
-        "stock": 12.0,
-        "sustituto_id": "prod_02",
-        "descripcion": "Costillar de cerdo jugoso ideal para cocción lenta con salsa BBQ o limón y orégano.",
-        "imagen_url": make_svg("#991b1b", "#b91c1c", ICON_STEAK, "Costillar de Cerdo", "Agrosuper · Jugoso a la Brasa")
+        "id": "prod_30", "nombre": "Marraqueta Fresca Pack 6 Unidades", "marca": "Panadería UTEM",
+        "categoria": "abarrote", "precio": 1690, "unidad": "bolsa", "stock": 30.0, "sustituto_id": None,
+        "descripcion": "Pan batido crocante recién horneado, indispensable para choripanes.",
+        "imagen_url": wm("Marraqueta_bread.jpg")
     },
     {
-        "id": "prod_22",
-        "nombre": "Pechuga de Pollo Deshuesada",
-        "marca": "Ariztía",
-        "categoria": "carnico",
-        "precio": 5490,
-        "unidad": "kg",
-        "stock": 14.0,
-        "sustituto_id": None,
-        "descripcion": "Pechuga fresca sin hueso ideal para brochetas parrilleras y menú liviano.",
-        "imagen_url": make_svg("#9a3412", "#c2410c", ICON_STEAK, "Pechuga Deshuesada", "Ariztía · Ideal Brochetas")
+        "id": "prod_31", "nombre": "Pan de Ajo y Mantequilla 300g", "marca": "Boulangerie Sur",
+        "categoria": "abarrote", "precio": 2690, "unidad": "pack", "stock": 16.0, "sustituto_id": "prod_30",
+        "descripcion": "Pan rústico precortado con mantequilla de ajo y perejil para tostar en parrilla.",
+        "imagen_url": wm("Garlicbread.jpg")
     },
     {
-        "id": "prod_23",
-        "nombre": "Pebre Chileno Artesanal 300g",
-        "marca": "El Quincho Gourmet",
-        "categoria": "abarrote",
-        "precio": 2290,
-        "unidad": "frasco",
-        "stock": 20.0,
-        "sustituto_id": None,
-        "descripcion": "Pebre fresco con tomate, cilantro, cebolla morada, ajo y ají verde picado fino.",
-        "imagen_url": make_svg("#166534", "#15803d", ICON_SAUCE, "Pebre Artesanal 300g", "Clásico Chileno · Listo para Servir")
+        "id": "prod_32", "nombre": "Baguette Rústica Artesanal", "marca": "Panadería UTEM",
+        "categoria": "abarrote", "precio": 1490, "unidad": "unidad", "stock": 22.0, "sustituto_id": "prod_30",
+        "descripcion": "Barra francesa tradicional de corteza crujiente.",
+        "imagen_url": wm("Baguette.jpg")
     },
     {
-        "id": "prod_24",
-        "nombre": "Cerveza Sin Alcohol 0.0% Pack 6u",
-        "marca": "Kunstmann Valdivia",
-        "categoria": "bebida",
-        "precio": 5990,
-        "unidad": "pack",
-        "stock": 16.0,
-        "sustituto_id": "prod_08",
-        "descripcion": "Pack de 6 botellas de cerveza artesanal 0.0% alcohol elaborada en Valdivia.",
-        "imagen_url": make_svg("#0f172a", "#1e293b", ICON_DRINK, "Cerveza 0.0% Pack 6u", "Kunstmann · Sin Alcohol")
+        "id": "prod_33", "nombre": "Palta Hass Seleccionada 1kg", "marca": "Valle de Quillota",
+        "categoria": "vegetariano", "precio": 4990, "unidad": "malla", "stock": 15.0, "sustituto_id": None,
+        "descripcion": "Paltas Hass cremosas maduradas al punto para guacamole o acompañamiento.",
+        "imagen_url": wm("Avocado.jpg")
+    },
+    {
+        "id": "prod_34", "nombre": "Tomates Limachinos 1kg", "marca": "Huerto del Maipo",
+        "categoria": "vegetariano", "precio": 2190, "unidad": "malla", "stock": 24.0, "sustituto_id": None,
+        "descripcion": "Tomates jugosos de piel fina para ensalada a la chilena.",
+        "imagen_url": wm("Tomato_je.jpg")
+    },
+    {
+        "id": "prod_35", "nombre": "Cebolla Morada Fresca 1kg", "marca": "AgroFresco Central",
+        "categoria": "vegetariano", "precio": 1590, "unidad": "malla", "stock": 28.0, "sustituto_id": None,
+        "descripcion": "Cebolla morada dulce ideal para ensaladas, pebre o asar en rodajas.",
+        "imagen_url": wm("Red_onion.jpg")
+    },
+    {
+        "id": "prod_36", "nombre": "Papas Mayo / Parrilleras 2kg", "marca": "Chiloé Nativo",
+        "categoria": "vegetariano", "precio": 2490, "unidad": "malla", "stock": 25.0, "sustituto_id": None,
+        "descripcion": "Papas seleccionadas ideales para asar al rescoldo o hacer papas mayo.",
+        "imagen_url": wm("Potatoes.jpg")
+    },
+    {
+        "id": "prod_37", "nombre": "Zapallo Italiano Fresco", "marca": "Huerto del Maipo",
+        "categoria": "vegetariano", "precio": 990, "unidad": "unidad", "stock": 22.0, "sustituto_id": "prod_05",
+        "descripcion": "Zapallito tierno para cortar en láminas y grillar con aceite de oliva.",
+        "imagen_url": wm("Zucchini-Whole.jpg")
+    },
+    {
+        "id": "prod_38", "nombre": "Berenjena Morada Seleccionada", "marca": "Huerto del Maipo",
+        "categoria": "vegetariano", "precio": 1290, "unidad": "unidad", "stock": 18.0, "sustituto_id": "prod_37",
+        "descripcion": "Berenjena carnosa ideal para asar en rodajas con sal de mar y orégano.",
+        "imagen_url": wm("Aubergine.jpg")
+    },
+    {
+        "id": "prod_39", "nombre": "Salsa Barbecue Ahumada 350g", "marca": "El Quincho Gourmet",
+        "categoria": "abarrote", "precio": 3290, "unidad": "frasco", "stock": 19.0, "sustituto_id": "prod_18",
+        "descripcion": "Salsa BBQ espesa con notas de humo y miel para glasear costillares.",
+        "imagen_url": wm("Barbecuesauces.jpg")
+    },
+    {
+        "id": "prod_40", "nombre": "Limonada Casera Menta Jengibre 1.5L", "marca": "Guallarauco",
+        "categoria": "bebida", "precio": 2790, "unidad": "botella", "stock": 20.0, "sustituto_id": "prod_19",
+        "descripcion": "Bebida refrescante de limón natural con toque de menta fresca.",
+        "imagen_url": wm("Homemade_Lemonade.jpg")
     }
 ]
 
 catalogo_completo = {
     "tienda": "Parrilleros UTEM - Tienda Oficial Retail",
     "moneda": "CLP",
-    "productos": productos_24
+    "productos": productos_40
 }
 
 for r in [os.path.join(REPO_DIR, 'data/catalogo_tienda.json'), os.path.join(REPO_DIR, 'catalogo_tienda.json')]:
     with open(r, 'w', encoding='utf-8') as f:
         json.dump(catalogo_completo, f, indent=2, ensure_ascii=False)
-    print(f"Catálogo actualizado en: {r} ({len(productos_24)} productos)")
+    print(f"Catálogo actualizado en: {r} ({len(productos_40)} productos)")
