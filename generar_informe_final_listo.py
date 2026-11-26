@@ -83,25 +83,15 @@ cuerpo_informe = """# UNIVERSIDAD TECNOLÓGICA METROPOLITANA (UTEM)
 # INFORME FINAL: DESARROLLO MULTIPARADIGMA EN PYTHON DE UN COMPONENTE DE E-COMMERCE CON ASISTENCIA DE IA GENERATIVA
 ### Tarea 1: Tienda en Línea y Carrito Evento Especial ("Asado Parrillero")
 
-**Estudiante(s):** [Ingresa aquí tu Nombre Completo] — RUT: [xx.xxx.xxx-x]  
-*(Si el proyecto fue realizado en equipo, incluir los nombres y RUTs de todos los integrantes)*  
+**Estudiante:** Malaquías González — RUT: 21.920.161-3  
 **Docente de Cátedra:** Juan Pablo Elgueta  
 **Equipo Docente de la Asignatura:** Roxana López, Javier Aranda, Leonardo Bravo, Juan Pablo Elgueta  
-**Carrera:** Ingeniería Civil en Computación / Ingeniería en Informática  
+**Carrera:** Ingeniería en Informática  
 **Semestre Académico:** Segundo Semestre 2026  
 **Fecha de Entrega:** Domingo 29 de Noviembre de 2026  
 **Santiago de Chile**
 
----
 
-## PAUTA DE FORMATO INSTITUCIONAL (UTEM)
-* **Estilo de Redacción:** Rigurosa tercera persona singular ("Se desarrolló", "Se observó", "El sistema calcula").
-* **Tipografía oficial en Microsoft Word:** Calibri 12 pt para cuerpo de texto.
-* **Interlineado:** 1,5 líneas con espaciado posterior de 6 pt.
-* **Márgenes:** Estándar de 3,0 cm en los cuatro bordes (superior, inferior, izquierdo, derecho).
-* **Bloques de Código Fuente:** Fuente monoespaciada Consolas o Courier New 9,5 pt con interlineado sencillo (1,0) para preservar la indentación.
-* **Norma Bibliográfica:** American Psychological Association (APA), 7ª Edición (mínimo 3 citas por cada tema del Marco Teórico).
-* **Estructura de Evaluación (Ponderación 40%):** Informe Final Escrito (50 puntos / 20%) y Presentación Final en Equipo con Demostración en Vivo (50 puntos / 20%).
 
 ---
 
@@ -121,7 +111,7 @@ cuerpo_informe = """# UNIVERSIDAD TECNOLÓGICA METROPOLITANA (UTEM)
    2.4 Inteligencia Artificial generativa, prompting y e-commerce  
 3. **Etapa 1: Montaje de la Tienda**  
    3.1 Plataforma y configuración general  
-   3.2 Elementos mínimos: catálogo de 20 productos y navegación, carrito y checkout, medios de pago en modo de prueba, identidad visual  
+   3.2 Elementos mínimos: catálogo de 24 productos y navegación, carrito y checkout, medios de pago en modo de prueba, identidad visual  
    3.3 Elementos recomendados incorporados  
    3.4 Evidencias de funcionamiento (URL, arquitectura visual, marcadores y capturas)  
    3.5 Decisiones de configuración justificadas  
@@ -181,13 +171,13 @@ Frente a esta limitación, el presente proyecto diseña e implementa el **Carrit
 
 ### 1.2 Justificación de la plataforma elegida (Tiendanube / Shopify / Render)
 Para el desarrollo de la **Etapa 1** se implementó una arquitectura e-commerce híbrida y flexible:
-1. **Tienda Web Autónoma en Python (`servidor_tienda.py`):** Un servidor e-commerce completo con estética retail inspirada en **Jumbo.cl**, paleta verde institucional (#00843D), catálogo de 20 productos, buscador en tiempo real, carrito lateral y pasarela de pago en modo Sandbox.
-2. **Compatibilidad con Shopify Partners:** El sistema genera y expone automáticamente el archivo oficial `data/catalogo_shopify.csv` (vía endpoint `GET /api/export/shopify.csv`) para importar los 20 productos a tiendas Shopify o Tiendanube en un solo clic.
+1. **Tienda Web Autónoma en Python (`servidor_tienda.py`):** Un servidor e-commerce completo con estética retail inspirada en **Jumbo.cl**, paleta verde institucional (#00843D), catálogo de 24 productos, buscador en tiempo real, carrito lateral y pasarela de pago en modo Sandbox.
+2. **Compatibilidad con Shopify Partners:** El sistema genera y expone automáticamente el archivo oficial `data/catalogo_shopify.csv` (vía endpoint `GET /api/export/shopify.csv`) para importar los 24 productos a tiendas Shopify o Tiendanube en un solo clic.
 3. **Despliegue Gratuito en la Nube:** El servidor backend está preparado con `Procfile`, `render.yaml` y enlace de variables de entorno (`PORT`) para su despliegue continuo en plataformas gratuitas como **Render.com** o **Railway**.
 
 ### 1.3 Metodología de investigación y desarrollo
 El trabajo se estructuró rigurosamente en dos etapas consecutivas y complementarias:
-1. **Etapa 1 (Montaje de Tienda Operativa):** Configuración técnica del catálogo ampliado a 20 productos esenciales, navegación categorizada, buscador instantáneo, identidad visual institucional (*"Parrilleros UTEM"*), carrito lateral accesible y pasarela de checkout en modo de prueba Sandbox.
+1. **Etapa 1 (Montaje de Tienda Operativa):** Configuración técnica del catálogo ampliado a 24 productos esenciales, navegación categorizada, buscador instantáneo, identidad visual institucional (*"Parrilleros UTEM"*), carrito lateral accesible y pasarela de checkout en modo de prueba Sandbox.
 2. **Etapa 2 (Desarrollo Multiparadigma en Python):** Programación del núcleo lógico del Carrito Evento Especial bajo tres paradigmas disímiles: **Imperativo**, **Orientado a Objetos (POO)** y **Funcional**. Dicho desarrollo se efectuó bajo supervisión analítica de Inteligencia Artificial generativa, documentando los prompts de diseño, identificando anomalías algorítmicas y verificando que las tres soluciones alcancen una paridad matemática exacta ante las mismas entradas.
 
 ### 1.4 Estructura del informe
@@ -222,12 +212,12 @@ En el ámbito del comercio electrónico, donde los errores aritméticos de stock
 ## 3. ETAPA 1: MONTAJE DE LA TIENDA
 
 ### 3.1 Plataforma y configuración general
-Se montó y parametrizó la tienda en línea oficial bajo el nombre comercial **"Parrilleros UTEM - Supermercado del Asado"**. La tienda opera con un catálogo ampliado de **20 productos** categorizados y cuenta con un servidor e-commerce local de demostración continua (`servidor_tienda.py`), compatible con despliegue en la nube (Render / Railway) y con exportación masiva para Shopify Partners en `data/catalogo_shopify.csv`.
+Se montó y parametrizó la tienda en línea oficial bajo el nombre comercial **"Parrilleros UTEM - Supermercado del Asado"**. La tienda opera con un catálogo ampliado de **24 productos** categorizados y cuenta con un servidor e-commerce local de demostración continua (`servidor_tienda.py`), compatible con despliegue en la nube (Render / Railway) y con exportación masiva para Shopify Partners en `data/catalogo_shopify.csv`.
 
 Se configuró la tienda con moneda de curso legal chilena (**CLP**), almacén centralizado e inventario físico inicial.
 
 ### 3.2 Elementos mínimos obligatorios
-1. **Catálogo y Navegación:** El catálogo comprende 20 productos de alta fidelidad organizados en cinco categorías principales:
+1. **Catálogo y Navegación:** El catálogo comprende 24 productos de alta fidelidad organizados en cinco categorías principales:
    * *Carnes & Embutidos:* Lomo Vetado Vacuno ($14.990/kg, stock: 3.0 kg), Sobrecostilla Vacuno ($9.990/kg, stock: 15.0 kg), Chorizo Parrillero Artesanal ($4.990/pack, stock: 20 packs), Entraña Vacuno Nacional ($18.990/kg, stock: 8.0 kg), Punta Picana ($12.990/kg, stock: 10.0 kg), Longaniza Tradicional de Chillán ($5.490/pack, stock: 15 packs), Prietas con Nuez ($4.290/pack, stock: 12 packs).
    * *Vegetariano:* Hamburguesa de Lentejas/Garbanzos ($3.990/pack, stock: 10 packs), Pimiento Morrón Rojo ($1.200/u, stock: 30 u), Queso Provolone para Parrilla ($3.990/u, stock: 20 u), Champiñones Portobello Gigantes ($2.490/bandeja, stock: 18 b.), Choclos Dulces Selección ($1.990/malla, stock: 25 m.).
    * *Carbón & Fuego:* Carbón Vegetal Espino 2.5kg ($3.500/bolsa, stock: 12 bolsas), Carbón Quebracho Blanco 4kg ($5.990/bolsa, stock: 15 bolsas), Iniciador de Fuego Ecológico 24u ($1.990/caja, stock: 30 cajas).
@@ -257,7 +247,7 @@ Se configuró la tienda con moneda de curso legal chilena (**CLP**), almacén ce
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │  PARRILLEROS UTEM · TIENDA OFICIAL                   [Buscar producto...] 🛒 │
 ├──────────────────────────────────────────────────────────────────────────────┤
-│  [Todos (20)]  [Carnes (6)]  [Vegetariano (5)]  [Carbón (3)]  [Bebidas (4)]  │
+│  [Todos (24)]  [Carnes (6)]  [Vegetariano (5)]  [Carbón (3)]  [Bebidas (4)]  │
 ├──────────────────────────────────────────────────────────────────────────────┤
 │  BANNER HERO: "El Mejor Asado Empieza Aquí — Especial Temporada 2026"        │
 │  [ ⚡ Armar Asado Automático con IA ]   [ Ver Todo el Catálogo ]             │
@@ -375,7 +365,7 @@ Se configuró la tienda con moneda de curso legal chilena (**CLP**), almacén ce
 ### 3.5 Decisiones de configuración justificadas
 1. **Modelado Monetario sin Centavos:** Dado que la legislación tributaria y el sistema bancario chileno eliminaron el uso de centavos en el peso (CLP), la tienda y los algoritmos redondean todos los precios al entero más próximo (`float(round(monto))`), previniendo discrepancias de decimales e incompatibilidades con Webpay/Transbank.
 2. **Restricción Intencionada de Stock en Bodega:** Se fijó el inventario físico inicial de Lomo Vetado en exactamente **3.0 kg** con el objetivo técnico expreso de forzar el quiebre de stock en eventos de mediana envergadura, permitiendo evidenciar el correcto funcionamiento del algoritmo de sustitución en la Etapa 2.
-3. **Estandarización de Identificadores (SKU):** Se establecieron identificadores únicos (`prod_01` a `prod_20`) asociados a categorías semánticas fijas (`carnico`, `vegetariano`, `carbon`, `sal`, `abarrote`, `bebida`), posibilitando la interoperabilidad entre el catálogo web y los tres scripts en Python.
+3. **Estandarización de Identificadores (SKU):** Se establecieron identificadores únicos (`prod_01` a `prod_24`) asociados a categorías semánticas fijas (`carnico`, `vegetariano`, `carbon`, `sal`, `abarrote`, `bebida`), posibilitando la interoperabilidad entre el catálogo web y los tres scripts en Python.
 
 ---
 

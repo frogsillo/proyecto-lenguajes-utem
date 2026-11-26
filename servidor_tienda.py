@@ -251,10 +251,11 @@ HTML_TIENDA = r"""<!DOCTYPE html>
 
         /* Hero Banner */
         .hero {
-            background: linear-gradient(rgba(17, 24, 39, 0.72), rgba(17, 24, 39, 0.82)),
-                        url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            background: radial-gradient(circle at 80% 30%, rgba(201, 42, 42, 0.35), transparent 50%),
+                        linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #064e3b 100%);
             color: white;
             padding: 44px 24px;
+            border-bottom: 3px solid var(--jumbo-green);
         }
         .hero-inner { max-width: 1320px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; }
         .hero-text { max-width: 720px; }
@@ -502,7 +503,7 @@ HTML_TIENDA = r"""<!DOCTYPE html>
                 <p>Cortes vacunos seleccionados, carbón vegetal de espino, alternativas veganas y nuestra integración aditiva con IA en Python (Imperativo, POO y Funcional) para armar tu evento en segundos.</p>
                 <div class="hero-btns">
                     <button class="btn-hero-primary" onclick="abrirModalIA()">⚡ Armar Asado Automático con IA</button>
-                    <a href="#catalogoSeccion" class="btn-hero-secondary">Explorar 20 Productos</a>
+                    <a href="#catalogoSeccion" class="btn-hero-secondary">Explorar 24 Productos</a>
                 </div>
             </div>
         </div>
@@ -512,7 +513,7 @@ HTML_TIENDA = r"""<!DOCTYPE html>
     <main class="main-container" id="catalogoSeccion">
         <div class="controls-bar">
             <div class="category-pills">
-                <button class="cat-pill active" onclick="filtrarCategoria('todos', this)">Todos (20)</button>
+                <button class="cat-pill active" onclick="filtrarCategoria('todos', this)">Todos (24)</button>
                 <button class="cat-pill" onclick="filtrarCategoria('carnico', this)">Carnes & Embutidos</button>
                 <button class="cat-pill" onclick="filtrarCategoria('vegetariano', this)">Vegetariano</button>
                 <button class="cat-pill" onclick="filtrarCategoria('carbon', this)">Carbón & Fuego</button>
@@ -537,7 +538,7 @@ HTML_TIENDA = r"""<!DOCTYPE html>
         <div class="footer-inner">
             <div>
                 <div class="footer-title">Parrilleros UTEM S.A.</div>
-                <p>Proyecto académico de Ingeniería Civil en Computación — Asignatura Lenguajes de Programación (Semestre 2-2026).</p>
+                <p>Proyecto académico de Ingeniería en Informática — Asignatura Lenguajes de Programación (Semestre 2-2026).</p>
                 <div class="trust-pills">
                     <span class="trust-pill">🔒 SSL/TLS 1.3</span>
                     <span class="trust-pill">🛡️ PCI-DSS Sandbox</span>
