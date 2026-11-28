@@ -1,6 +1,6 @@
 # REGISTRO CONSOLIDADO DE PROMPTING, SUPERVISIÓN Y DEFENSA MULTIPARADIGMA
 **Asignatura:** Lenguajes de Programación  
-**Carrera:** Ingeniería Civil en Computación  
+**Carrera:** Ingeniería en Informática  
 **Institución:** Universidad Tecnológica Metropolitana (UTEM)  
 **Semestre:** 2-2026  
 **Documento Oficial de Respaldo Metodológico (Pauta de Evaluación)**

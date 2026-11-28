@@ -1,7 +1,9 @@
 # Proyecto: Carrito Evento Especial Multiparadigma en Python
 **Asignatura:** Lenguajes de Programación  
-**Carrera:** Ingeniería Civil en Computación  
+**Carrera:** Ingeniería en Informática  
 **Institución:** Universidad Tecnológica Metropolitana (UTEM)  
+**Integrantes:** Malaquías González · Vicente Castro  
+**Docente de Cátedra:** Juan Pablo Elgueta  
 **Semestre:** 2-2026  
 
 ---
@@ -13,9 +15,9 @@ Este proyecto aborda el desarrollo de un componente de comercio electrónico adi
 2. **Paradigma Orientado a Objetos (POO)** (`src/poo/`): Abstracción del dominio (`Producto`, `ItemCarrito`, `Carrito`), encapsulamiento de inventario y aplicación del patrón de comportamiento **Strategy** con polimorfismo para las reglas de promoción.
 3. **Paradigma Funcional** (`src/funcional/`): Estructuras de datos inmutables (tuplas), funciones puras con transparencia referencial y transformaciones basadas en funciones de orden superior (`map`, `filter`, `reduce`).
 
-### Etapa 1: Tienda en Línea Operativa
-* **Plataforma:** Compatible e importable directamente en **Tiendanube** y **Shopify** mediante los archivos CSV incluidos (`data/catalogo_tiendanube.csv` y `data/catalogo_shopify.csv`).
-* **Servidor Local de Demostración:** Incluye `servidor_tienda.py`, un servidor e-commerce autónomo en Python que despliega la tienda en `http://localhost:8000` con identidad visual *"Parrilleros UTEM"*, catálogo navegable con buscador, carrito interactivo y checkout con pasarela de pagos en modo de prueba (*sandbox*).
+### Etapa 1: Tienda en Línea Operativa (40 Productos)
+* **Tienda en Shopify (Modo de Prueba):** `https://parrilleros-utem.myshopify.com` (importada con `data/catalogo_shopify.csv` de **40 productos reales** con fotografías verificadas y pasarela *Bogus Gateway*).
+* **Servidor Local / Cloud Integrado (`servidor_tienda.py`):** Despliega la tienda retail en `http://localhost:8000` (desplegable gratis en Render/Railway) con identidad visual *"Parrilleros UTEM"*, buscador en tiempo real, cuentas/Guest Checkout, cupones (`BIENVENIDA10`, `UTEM2026`), reseñas verificadas, panel administrativo/postventa RMA, SEO (`/sitemap.xml`) y conexión en vivo `POST /api/carrito-evento` a los 3 paradigmas Python.
 
 ### Etapa 2: Reglas de Negocio del Carrito Evento Especial
 * **Cálculo Paramétrico de Raciones:** 350g de carne por adulto, 150g por niño, 1 pack de chorizo cada 5 personas, menú vegetariano y 0.5L de bebida por persona.
