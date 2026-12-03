@@ -27,6 +27,14 @@ sys.path.append(DIRECTORIO_RAIZ)
 from src.imperativo.carrito_imperativo import procesar_carrito_imperativo
 from src.poo.carrito_poo import procesar_carrito_poo
 from src.funcional.carrito_funcional import procesar_carrito_funcional
+from src.utils.database import (
+    inicializar_db,
+    obtener_catalogo_db,
+    obtener_pedidos_db,
+    actualizar_stocks_db,
+    procesar_compra_db,
+    actualizar_pedido_db,
+)
 
 RUTA_CATALOGO = os.path.join(DIRECTORIO_RAIZ, "catalogo_tienda.json")
 if not os.path.exists(RUTA_CATALOGO):
@@ -36,20 +44,7 @@ RUTA_SHOPIFY_CSV = os.path.join(DIRECTORIO_RAIZ, "data", "catalogo_shopify.csv")
 
 
 def cargar_catalogo():
-    with open(RUTA_CATALOGO, "r", encoding="utf-8") as f:
-        return json.load(f)
-
-
-def guardar_catalogo(datos):
-    """Persiste los cambios del catálogo en disco (catalogo_tienda.json y data/catalogo_tienda.json)."""
-    rutas_destino = [
-        os.path.join(DIRECTORIO_RAIZ, "catalogo_tienda.json"),
-        os.path.join(DIRECTORIO_RAIZ, "data", "catalogo_tienda.json"),
-    ]
-    for ruta in rutas_destino:
-        if os.path.exists(os.path.dirname(ruta)):
-            with open(ruta, "w", encoding="utf-8") as f:
-                json.dump(datos, f, indent=2, ensure_ascii=False)
+    return obtener_catalogo_db()
 
 
 HTML_TIENDA = r"""<!DOCTYPE html>
@@ -747,14 +742,36 @@ HTML_TIENDA = r"""<!DOCTYPE html>
         // Rol actual en el Panel Admin
         let rolAdminActual = 'Administrador';
 
+        function mostrarToastStock(mensaje) {
+            let toast = document.getElementById('stockToast');
+            if (!toast) {
+                toast = document.createElement('div');
+                toast.id = 'stockToast';
+                toast.style.cssText = 'position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:#991b1b; color:#fff; padding:12px 20px; border-radius:10px; font-weight:700; font-size:0.9rem; z-index:9999; box-shadow:0 8px 24px rgba(0,0,0,0.28); transition:opacity 0.25s;';
+                document.body.appendChild(toast);
+            }
+            toast.innerText = mensaje;
+            toast.style.opacity = '1';
+            toast.style.display = 'block';
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => { toast.style.opacity = '0'; setTimeout(() => toast.style.display = 'none', 250); }, 2800);
+        }
+
         // =========================================================================
-        // 1. CARGA Y RENDERIZADO DE CATÁLOGO
+        // 1. CARGA Y RENDERIZADO DE CATÁLOGO (DESDE SQLITE LOCAL)
         // =========================================================================
         async function cargarProductos() {
             try {
-                const res = await fetch('/api/products');
-                const data = await res.json();
+                const [resProd, resPed] = await Promise.all([
+                    fetch('/api/products'),
+                    fetch('/api/orders')
+                ]);
+                const data = await resProd.json();
                 catalogoProductos = data.productos;
+                if (resPed.ok) {
+                    const dataPed = await resPed.json();
+                    if (Array.isArray(dataPed.pedidos)) pedidosTienda = dataPed.pedidos;
+                }
                 renderizarGrid(catalogoProductos);
             } catch (err) {
                 console.error("Error al cargar catálogo:", err);
@@ -770,24 +787,35 @@ HTML_TIENDA = r"""<!DOCTYPE html>
 
             grid.innerHTML = productos.map(p => {
                 const enCarrito = carrito[p.id] ? carrito[p.id].cantidad : 0;
-                const stockBadge = p.stock <= 3 ? `<span class="badge-stock">⚠️ Stock Crítico: ${p.stock} ${p.unidad}</span>` : '';
+                const agotado = p.stock <= 0;
+                const stockBadge = agotado
+                    ? '<span class="badge-stock" style="background:#111827;">⛔ AGOTADO (0 disp.)</span>'
+                    : (p.stock <= 3 ? `<span class="badge-stock">⚠️ Stock Crítico: ${p.stock} ${p.unidad}</span>` : '');
                 const comboBadge = ['carnico', 'carbon', 'sal'].includes(p.categoria) ? '<span class="badge-combo">10% Dcto Combo</span>' : '';
                 const isWish = wishlist.has(p.id);
                 const revs = resenasPorProducto[p.id] || [];
                 const ratingTxt = revs.length > 0 ? `★ 5.0 (${revs.length})` : `★ 4.8 (12)`;
 
-                let actionBtn = `
-                    <button class="btn-detail" onclick="verFicha('${p.id}')">Ver Detalle</button>
-                    <button class="btn-add" onclick="agregarAlCarrito('${p.id}')">+ Agregar</button>
-                `;
-                if (enCarrito > 0) {
+                let actionBtn = '';
+                if (agotado) {
+                    actionBtn = `
+                        <button class="btn-detail" onclick="verFicha('${p.id}')">Ver Detalle</button>
+                        <button class="btn-add" disabled style="background:#9ca3af; cursor:not-allowed;">Sin Stock</button>
+                    `;
+                } else if (enCarrito > 0) {
+                    const alTope = enCarrito >= p.stock;
                     actionBtn = `
                         <button class="btn-detail" onclick="verFicha('${p.id}')">Detalle</button>
                         <div class="qty-stepper">
                             <button class="btn-step" onclick="modificarCantidad('${p.id}', -1)">-</button>
-                            <span class="step-val">${enCarrito}</span>
-                            <button class="btn-step" onclick="modificarCantidad('${p.id}', 1)">+</button>
+                            <span class="step-val">${enCarrito} / ${p.stock}</span>
+                            <button class="btn-step" ${alTope ? 'disabled style="opacity:0.4; cursor:not-allowed;"' : ''} onclick="modificarCantidad('${p.id}', 1)">+</button>
                         </div>
+                    `;
+                } else {
+                    actionBtn = `
+                        <button class="btn-detail" onclick="verFicha('${p.id}')">Ver Detalle</button>
+                        <button class="btn-add" onclick="agregarAlCarrito('${p.id}')">+ Agregar</button>
                     `;
                 }
 
@@ -910,19 +938,35 @@ HTML_TIENDA = r"""<!DOCTYPE html>
         }
 
         // =========================================================================
-        // 3. GESTIÓN DEL CARRITO, CUPONES Y CÁLCULO DE DESPACHO
+        // 3. GESTIÓN DEL CARRITO, CUPONES Y CÁLCULO DE DESPACHO (CON TOPE DE STOCK)
         // =========================================================================
         function agregarAlCarrito(idProducto, cantidad = 1) {
             const producto = catalogoProductos.find(p => p.id === idProducto);
             if (!producto) return;
+            if (producto.stock <= 0) {
+                mostrarToastStock(`⛔ ${producto.nombre} está agotado (0 ${producto.unidad} en bodega).`);
+                return;
+            }
+            const actual = carrito[idProducto] ? carrito[idProducto].cantidad : 0;
+            if (actual + cantidad > producto.stock + 1e-6) {
+                mostrarToastStock(`⚠️ Stock máximo alcanzado: solo quedan ${producto.stock} ${producto.unidad} de ${producto.nombre}.`);
+                return;
+            }
             if (!carrito[idProducto]) carrito[idProducto] = { producto, cantidad: 0 };
-            carrito[idProducto].cantidad += cantidad;
+            carrito[idProducto].producto = producto;
+            carrito[idProducto].cantidad = +(actual + cantidad).toFixed(2);
             actualizarEstadoCarrito();
         }
 
         function modificarCantidad(idProducto, delta) {
             if (!carrito[idProducto]) return;
-            carrito[idProducto].cantidad += delta;
+            const producto = catalogoProductos.find(p => p.id === idProducto) || carrito[idProducto].producto;
+            const nuevaCant = +(carrito[idProducto].cantidad + delta).toFixed(2);
+            if (delta > 0 && nuevaCant > producto.stock + 1e-6) {
+                mostrarToastStock(`⚠️ Stock máximo alcanzado: solo quedan ${producto.stock} ${producto.unidad} de ${producto.nombre}.`);
+                return;
+            }
+            carrito[idProducto].cantidad = nuevaCant;
             if (carrito[idProducto].cantidad <= 0) delete carrito[idProducto];
             actualizarEstadoCarrito();
         }
@@ -1212,42 +1256,62 @@ HTML_TIENDA = r"""<!DOCTYPE html>
             document.getElementById('boxCuotas').style.display = m.includes('Tarjeta') ? 'flex' : 'none';
         }
 
-        function confirmarPagoSandbox(e) {
+        async function confirmarPagoSandbox(e) {
             e.preventDefault();
+            const btn = e.target.querySelector('button[type="submit"]');
+            if (btn) { btn.disabled = true; btn.innerText = 'Procesando en Base de Datos SQLite...'; }
+
             const t = calcularTotalesCarrito();
             const cliente = document.getElementById('chkCliente').value;
             const metodo = document.getElementById('chkMetodo').value;
-            const numOrden = "UTEM-2026-" + Math.floor(1000 + Math.random() * 9000);
-            const tracking = "CLX-" + Math.floor(100000 + Math.random() * 899999) + "-RM";
-            const fecha = new Date().toLocaleString('es-CL');
 
-            // Registrar en historial y descontar stock local simulado
             const itemsCompra = Object.keys(carrito).map(id => {
                 const p = carrito[id].producto;
-                p.stock = Math.max(0, +(p.stock - carrito[id].cantidad).toFixed(2));
-                return { nombre: p.nombre, cantidad: carrito[id].cantidad, precio: p.precio };
+                return { id: p.id, nombre: p.nombre, cantidad: carrito[id].cantidad, precio: p.precio };
             });
 
-            pedidosTienda.unshift({
-                id: numOrden, fecha, cliente, metodoPago: metodo, estado: 'Recibido',
-                tracking, total: t.totalFinal, rmaEstado: 'Sin solicitudes', items: itemsCompra
-            });
-            if (usuarioActual) usuarioActual.puntos += Math.floor(t.totalFinal / 1000);
+            try {
+                const res = await fetch('/api/checkout', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        cliente,
+                        metodo_pago: metodo,
+                        total: t.totalFinal,
+                        items: itemsCompra
+                    })
+                });
+                const data = await res.json();
+                if (!res.ok || data.status !== 'ok') {
+                    mostrarToastStock('✖ ' + (data.error || 'Error de stock en base de datos'));
+                    if (btn) { btn.disabled = false; btn.innerText = '✔ Confirmar y Simular Pago Aprobado'; }
+                    return;
+                }
 
-            document.getElementById('modalCheckoutBody').innerHTML = `
-                <div style="text-align:center; margin-bottom:16px;">
-                    <span style="background:#ecfdf5; color:var(--jumbo-green); border:2px solid var(--jumbo-green); padding:5px 14px; border-radius:20px; font-weight:800;">✔ PAGO APROBADO (MODO SANDBOX)</span>
-                    <h2 style="margin-top:10px; font-weight:800;">Orden #${numOrden}</h2>
-                    <p style="font-size:0.84rem; color:var(--gray-500);">${fecha} · Código Rastreo: <strong>${tracking}</strong></p>
-                </div>
-                <div style="background:#f8fafc; padding:12px; border-radius:8px; font-size:0.86rem; margin-bottom:14px;">
-                    <strong>Cliente:</strong> ${cliente}<br>
-                    <strong>Medio de Pago:</strong> ${metodo}<br>
-                    <strong>Estado Logístico:</strong> Recibido (Listo en Panel Admin y Mi Cuenta para seguimiento/RMA)
-                </div>
-                <div style="font-size:1.25rem; font-weight:800; text-align:right; margin-bottom:14px;">TOTAL PAGADO: $${t.totalFinal.toLocaleString('es-CL')} CLP</div>
-                <button class="btn-checkout" onclick="finalizarOrdenYLimpiar()">Cerrar y Volver a la Tienda</button>
-            `;
+                // Sincronizar catálogo y pedidos con lo persistido en SQLite
+                catalogoProductos = data.productos;
+                pedidosTienda.unshift(data.orden);
+                if (usuarioActual) usuarioActual.puntos += Math.floor(t.totalFinal / 1000);
+
+                const orden = data.orden;
+                document.getElementById('modalCheckoutBody').innerHTML = `
+                    <div style="text-align:center; margin-bottom:16px;">
+                        <span style="background:#ecfdf5; color:var(--jumbo-green); border:2px solid var(--jumbo-green); padding:5px 14px; border-radius:20px; font-weight:800;">✔ PAGO APROBADO Y STOCK DESCONTADO EN BD</span>
+                        <h2 style="margin-top:10px; font-weight:800;">Orden #${orden.id}</h2>
+                        <p style="font-size:0.84rem; color:var(--gray-500);">${orden.fecha} · Código Rastreo: <strong>${orden.tracking}</strong></p>
+                    </div>
+                    <div style="background:#f8fafc; padding:12px; border-radius:8px; font-size:0.86rem; margin-bottom:14px;">
+                        <strong>Cliente:</strong> ${orden.cliente}<br>
+                        <strong>Medio de Pago:</strong> ${orden.metodoPago}<br>
+                        <strong>Base de Datos:</strong> Stock descontado permanentemente en <code>data/tienda.db</code> (SQLite) y <code>catalogo_tienda.json</code>.
+                    </div>
+                    <div style="font-size:1.25rem; font-weight:800; text-align:right; margin-bottom:14px;">TOTAL PAGADO: $${t.totalFinal.toLocaleString('es-CL')} CLP</div>
+                    <button class="btn-checkout" onclick="finalizarOrdenYLimpiar()">Cerrar y Volver a la Tienda</button>
+                `;
+            } catch (err) {
+                mostrarToastStock('✖ Error de conexión con el servidor: ' + err.message);
+                if (btn) { btn.disabled = false; btn.innerText = '✔ Confirmar y Simular Pago Aprobado'; }
+            }
         }
 
         function finalizarOrdenYLimpiar() {
@@ -1307,7 +1371,7 @@ HTML_TIENDA = r"""<!DOCTYPE html>
                 content = `
                     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px; background:#ecfdf5; border:1px solid #a7f3d0; padding:12px 14px; border-radius:8px;">
                         <div style="font-size:0.84rem; color:#065f46;">
-                            <strong>Base de Datos JSON Activa:</strong> Los cambios se guardan permanentemente en <code>catalogo_tienda.json</code>.
+                            <strong>Base de Datos Local SQLite (<code>data/tienda.db</code>) + JSON Activa:</strong> Stock y compras se guardan permanentemente en disco.
                         </div>
                         <button id="btnGuardarTodoStock" onclick="guardarTodoElStock()" style="background:#00843D; color:#ffffff; border:none; padding:10px 18px; border-radius:8px; font-size:0.88rem; font-weight:800; cursor:pointer; box-shadow:0 3px 10px rgba(0,132,61,0.3);">
                             💾 Guardar Todos los Cambios
@@ -1503,8 +1567,16 @@ class ManejadorTienda(BaseHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(sitemap.encode("utf-8"))
 
+        elif url.path == "/api/orders":
+            pedidos = obtener_pedidos_db()
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.end_headers()
+            self.wfile.write(json.dumps({"pedidos": pedidos}, ensure_ascii=False).encode("utf-8"))
+
         elif url.path == "/api/health":
-            resp = {"status": "ok", "app": "Parrilleros UTEM Retail", "engine": "Python 3.12"}
+            resp = {"status": "ok", "app": "Parrilleros UTEM Retail", "engine": "Python 3.12 + SQLite3"}
             self.send_response(200)
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.end_headers()
@@ -1562,12 +1634,6 @@ class ManejadorTienda(BaseHTTPRequestHandler):
             try:
                 datos_req = json.loads(cuerpo)
                 cambios = datos_req.get("cambios", [])
-                mapa_cambios = {}
-                for c in cambios:
-                    pid = c.get("id")
-                    val = float(c.get("stock"))
-                    if pid and val >= 0:
-                        mapa_cambios[pid] = round(val, 2)
             except Exception:
                 self.send_response(400)
                 self.send_header("Content-Type", "application/json; charset=utf-8")
@@ -1575,14 +1641,7 @@ class ManejadorTienda(BaseHTTPRequestHandler):
                 self.wfile.write(json.dumps({"status": "error", "error": "Formato inválido"}).encode("utf-8"))
                 return
 
-            catalogo_actual = cargar_catalogo()
-            actualizados = 0
-            for prod in catalogo_actual.get("productos", []):
-                if prod["id"] in mapa_cambios:
-                    prod["stock"] = mapa_cambios[prod["id"]]
-                    actualizados += 1
-
-            guardar_catalogo(catalogo_actual)
+            actualizados, productos_db = actualizar_stocks_db(cambios)
 
             self.send_response(200)
             self.send_header("Content-Type", "application/json; charset=utf-8")
@@ -1591,9 +1650,53 @@ class ManejadorTienda(BaseHTTPRequestHandler):
             resp = {
                 "status": "ok",
                 "actualizados": actualizados,
-                "productos": catalogo_actual["productos"],
+                "productos": productos_db,
             }
             self.wfile.write(json.dumps(resp, ensure_ascii=False).encode("utf-8"))
+
+        elif url.path == "/api/checkout":
+            longitud = int(self.headers.get("Content-Length", 0))
+            cuerpo = self.rfile.read(longitud).decode("utf-8")
+
+            try:
+                datos_req = json.loads(cuerpo)
+                cliente = datos_req.get("cliente", "Invitado")
+                metodo_pago = datos_req.get("metodo_pago", "Sandbox")
+                total = float(datos_req.get("total", 0))
+                items = datos_req.get("items", [])
+            except Exception:
+                self.send_response(400)
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.end_headers()
+                self.wfile.write(json.dumps({"status": "error", "error": "Datos de checkout inválidos"}).encode("utf-8"))
+                return
+
+            ok, resultado = procesar_compra_db(cliente, metodo_pago, total, items)
+            codigo_http = 200 if ok else 409
+            self.send_response(codigo_http)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.end_headers()
+            self.wfile.write(json.dumps(resultado, ensure_ascii=False).encode("utf-8"))
+
+        elif url.path == "/api/orders/update":
+            longitud = int(self.headers.get("Content-Length", 0))
+            cuerpo = self.rfile.read(longitud).decode("utf-8")
+            try:
+                datos_req = json.loads(cuerpo)
+                actualizar_pedido_db(
+                    datos_req.get("id"),
+                    estado=datos_req.get("estado"),
+                    rma_estado=datos_req.get("rma_estado"),
+                )
+            except Exception:
+                self.send_response(400)
+                self.end_headers()
+                return
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.end_headers()
+            self.wfile.write(json.dumps({"status": "ok"}).encode("utf-8"))
 
         else:
             self.send_response(404)
