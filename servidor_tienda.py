@@ -40,6 +40,18 @@ def cargar_catalogo():
         return json.load(f)
 
 
+def guardar_catalogo(datos):
+    """Persiste los cambios del catálogo en disco (catalogo_tienda.json y data/catalogo_tienda.json)."""
+    rutas_destino = [
+        os.path.join(DIRECTORIO_RAIZ, "catalogo_tienda.json"),
+        os.path.join(DIRECTORIO_RAIZ, "data", "catalogo_tienda.json"),
+    ]
+    for ruta in rutas_destino:
+        if os.path.exists(os.path.dirname(ruta)):
+            with open(ruta, "w", encoding="utf-8") as f:
+                json.dump(datos, f, indent=2, ensure_ascii=False)
+
+
 HTML_TIENDA = r"""<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -1283,14 +1295,27 @@ HTML_TIENDA = r"""<!DOCTYPE html>
                         <td><strong>${p.nombre}</strong></td>
                         <td>${p.categoria}</td>
                         <td>$${p.precio.toLocaleString('es-CL')}</td>
-                        <td><input type="number" step="0.5" value="${p.stock}" style="width:70px; padding:3px;" onchange="catalogoProductos[${idx}].stock=parseFloat(this.value); filtrarCatalogo();"> ${p.unidad}</td>
-                        <td>${p.stock <= 3 ? '<span style="color:#c92a2a; font-weight:700;">⚠️ Crítico</span>' : '<span style="color:var(--jumbo-green);">Normal</span>'}</td>
+                        <td>
+                            <input type="number" id="stock-input-${p.id}" min="0" step="0.5" value="${p.stock}" style="width:74px; padding:5px; border:1px solid #cbd5e1; border-radius:6px; font-weight:600;" oninput="actualizarVistaStockLocal(${idx}, this.value)"> ${p.unidad}
+                        </td>
+                        <td id="alerta-stock-${p.id}">${p.stock <= 3 ? '<span style="color:#c92a2a; font-weight:700;">⚠️ Crítico</span>' : '<span style="color:var(--jumbo-green); font-weight:600;">Normal</span>'}</td>
+                        <td>
+                            <button onclick="guardarStockIndividual('${p.id}', this)" style="background:#00843D; color:#ffffff; border:none; padding:6px 12px; border-radius:6px; font-size:0.8rem; font-weight:700; cursor:pointer;">💾 Guardar</button>
+                        </td>
                     </tr>
                 `).join('');
                 content = `
-                    <p style="font-size:0.84rem; color:var(--gray-500);">Rol activo: <strong>${rolAdminActual}</strong>. Edita cualquier stock en vivo y observa las alertas automáticas en la tienda.</p>
+                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px; background:#ecfdf5; border:1px solid #a7f3d0; padding:12px 14px; border-radius:8px;">
+                        <div style="font-size:0.84rem; color:#065f46;">
+                            <strong>Base de Datos JSON Activa:</strong> Los cambios se guardan permanentemente en <code>catalogo_tienda.json</code>.
+                        </div>
+                        <button id="btnGuardarTodoStock" onclick="guardarTodoElStock()" style="background:#00843D; color:#ffffff; border:none; padding:10px 18px; border-radius:8px; font-size:0.88rem; font-weight:800; cursor:pointer; box-shadow:0 3px 10px rgba(0,132,61,0.3);">
+                            💾 Guardar Todos los Cambios
+                        </button>
+                    </div>
+                    <div id="adminSaveStatus" style="display:none; margin-bottom:10px;"></div>
                     <table class="data-table">
-                        <thead><tr><th>SKU</th><th>Producto</th><th>Categoría</th><th>Precio</th><th>Stock Real</th><th>Alerta</th></tr></thead>
+                        <thead><tr><th>SKU</th><th>Producto</th><th>Categoría</th><th>Precio</th><th>Stock Real</th><th>Alerta</th><th>Acción</th></tr></thead>
                         <tbody>${rows}</tbody>
                     </table>
                 `;
@@ -1339,6 +1364,90 @@ HTML_TIENDA = r"""<!DOCTYPE html>
             }
 
             body.innerHTML = rolesSelect + tabsNav + content;
+        }
+
+        function actualizarVistaStockLocal(idx, valor) {
+            const num = parseFloat(valor);
+            if (isNaN(num) || num < 0) return;
+            catalogoProductos[idx].stock = num;
+            const id = catalogoProductos[idx].id;
+            const celda = document.getElementById('alerta-stock-' + id);
+            if (celda) {
+                celda.innerHTML = num <= 3
+                    ? '<span style="color:#c92a2a; font-weight:700;">⚠️ Crítico</span>'
+                    : '<span style="color:var(--jumbo-green); font-weight:600;">Normal</span>';
+            }
+            filtrarCatalogo();
+        }
+
+        async function guardarStockIndividual(idProd, btnEl) {
+            const inp = document.getElementById('stock-input-' + idProd);
+            const nuevoStock = parseFloat(inp.value);
+            if (isNaN(nuevoStock) || nuevoStock < 0) return;
+
+            const textoOriginal = btnEl.innerHTML;
+            btnEl.disabled = true;
+            btnEl.innerHTML = 'Guardando...';
+            try {
+                const res = await fetch('/api/products/stock', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ cambios: [{ id: idProd, stock: nuevoStock }] })
+                });
+                const data = await res.json();
+                if (res.ok && data.status === 'ok') {
+                    catalogoProductos = data.productos;
+                    filtrarCatalogo();
+                    mostrarEstadoGuardado(`✔ Stock de <strong>${idProd}</strong> guardado permanentemente en la base de datos (${nuevoStock}).`);
+                    btnEl.innerHTML = '✔ Guardado';
+                    setTimeout(() => { btnEl.innerHTML = textoOriginal; btnEl.disabled = false; }, 1400);
+                } else {
+                    throw new Error(data.error || 'Error al guardar');
+                }
+            } catch (err) {
+                mostrarEstadoGuardado('✖ Error al guardar en el servidor: ' + err.message, true);
+                btnEl.innerHTML = textoOriginal;
+                btnEl.disabled = false;
+            }
+        }
+
+        async function guardarTodoElStock() {
+            const btn = document.getElementById('btnGuardarTodoStock');
+            btn.disabled = true;
+            btn.innerHTML = 'Guardando cambios...';
+            const cambios = catalogoProductos.map(p => {
+                const inp = document.getElementById('stock-input-' + p.id);
+                const val = inp ? parseFloat(inp.value) : p.stock;
+                return { id: p.id, stock: isNaN(val) || val < 0 ? p.stock : val };
+            });
+            try {
+                const res = await fetch('/api/products/stock', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ cambios })
+                });
+                const data = await res.json();
+                if (res.ok && data.status === 'ok') {
+                    catalogoProductos = data.productos;
+                    filtrarCatalogo();
+                    mostrarEstadoGuardado(`✔ Se guardaron permanentemente los <strong>${data.actualizados} productos</strong> en <code>catalogo_tienda.json</code>. Puedes recargar la página (F5) y los cambios se mantendrán.`);
+                } else {
+                    throw new Error(data.error || 'Error al guardar');
+                }
+            } catch (err) {
+                mostrarEstadoGuardado('✖ Error al guardar el inventario: ' + err.message, true);
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = '💾 Guardar Todos los Cambios';
+            }
+        }
+
+        function mostrarEstadoGuardado(htmlMsg, esError = false) {
+            const box = document.getElementById('adminSaveStatus');
+            if (!box) return;
+            box.style.display = 'block';
+            box.className = esError ? 'alert-box' : 'alert-box success';
+            box.innerHTML = htmlMsg;
         }
 
         function cerrarModal(id) { document.getElementById(id).style.display = 'none'; }
@@ -1445,6 +1554,46 @@ class ManejadorTienda(BaseHTTPRequestHandler):
             self.send_header("Access-Control-Allow-Origin", "*")
             self.end_headers()
             self.wfile.write(json.dumps(boleta, ensure_ascii=False).encode("utf-8"))
+
+        elif url.path == "/api/products/stock":
+            longitud = int(self.headers.get("Content-Length", 0))
+            cuerpo = self.rfile.read(longitud).decode("utf-8")
+
+            try:
+                datos_req = json.loads(cuerpo)
+                cambios = datos_req.get("cambios", [])
+                mapa_cambios = {}
+                for c in cambios:
+                    pid = c.get("id")
+                    val = float(c.get("stock"))
+                    if pid and val >= 0:
+                        mapa_cambios[pid] = round(val, 2)
+            except Exception:
+                self.send_response(400)
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.end_headers()
+                self.wfile.write(json.dumps({"status": "error", "error": "Formato inválido"}).encode("utf-8"))
+                return
+
+            catalogo_actual = cargar_catalogo()
+            actualizados = 0
+            for prod in catalogo_actual.get("productos", []):
+                if prod["id"] in mapa_cambios:
+                    prod["stock"] = mapa_cambios[prod["id"]]
+                    actualizados += 1
+
+            guardar_catalogo(catalogo_actual)
+
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.end_headers()
+            resp = {
+                "status": "ok",
+                "actualizados": actualizados,
+                "productos": catalogo_actual["productos"],
+            }
+            self.wfile.write(json.dumps(resp, ensure_ascii=False).encode("utf-8"))
 
         else:
             self.send_response(404)
