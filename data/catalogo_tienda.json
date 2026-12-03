@@ -9,7 +9,7 @@
       "categoria": "carnico",
       "precio": 14990.0,
       "unidad": "kg",
-      "stock": 3.0,
+      "stock": 6.0,
       "sustituto_id": "prod_02",
       "descripcion": "Corte parrillero premium con infiltración de grasa que garantiza terneza y máxima jugosidad.",
       "imagen_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rib-steak-raw-MCB.jpg?width=600"

@@ -10,7 +10,7 @@ productos_40 = [
     # --- 1 al 8: BASE OFICIAL (INTACTOS EN REGLAS, PRECIOS Y STOCK) ---
     {
         "id": "prod_01", "nombre": "Lomo Vetado Vacuno", "marca": "Carnes Selección UTEM",
-        "categoria": "carnico", "precio": 14990, "unidad": "kg", "stock": 3.0, "sustituto_id": "prod_02",
+        "categoria": "carnico", "precio": 14990, "unidad": "kg", "stock": 50.0, "sustituto_id": "prod_02",
         "descripcion": "Corte parrillero premium con infiltración de grasa que garantiza terneza y máxima jugosidad.",
         "imagen_url": wm("Rib-steak-raw-MCB.jpg")
     },
